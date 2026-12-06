@@ -1,0 +1,235 @@
+dataset,dataset_key,model_family,model_name,channel_tag,explainer,channel_name,anatomical_region,sensor_modality,mean_abs_shap,importance_pct,rank
+UCI_HAR,uci_har,Classical_ML,ExtraTrees,9ch,TreeExplainer,body_acc_x,Waist (Smartphone),Body Acc,0.056749,14.8751,3
+UCI_HAR,uci_har,Classical_ML,ExtraTrees,9ch,TreeExplainer,body_acc_y,Waist (Smartphone),Body Acc,0.034851,9.1353,5
+UCI_HAR,uci_har,Classical_ML,ExtraTrees,9ch,TreeExplainer,body_acc_z,Waist (Smartphone),Body Acc,0.019289,5.056,9
+UCI_HAR,uci_har,Classical_ML,ExtraTrees,9ch,TreeExplainer,body_gyro_x,Waist (Smartphone),Body Gyro,0.02004,5.253,8
+UCI_HAR,uci_har,Classical_ML,ExtraTrees,9ch,TreeExplainer,body_gyro_y,Waist (Smartphone),Body Gyro,0.02197,5.7589,7
+UCI_HAR,uci_har,Classical_ML,ExtraTrees,9ch,TreeExplainer,body_gyro_z,Waist (Smartphone),Body Gyro,0.025532,6.6924,6
+UCI_HAR,uci_har,Classical_ML,ExtraTrees,9ch,TreeExplainer,total_acc_x,Waist (Smartphone),Total Acc,0.086434,22.6561,1
+UCI_HAR,uci_har,Classical_ML,ExtraTrees,9ch,TreeExplainer,total_acc_y,Waist (Smartphone),Total Acc,0.079003,20.7085,2
+UCI_HAR,uci_har,Classical_ML,ExtraTrees,9ch,TreeExplainer,total_acc_z,Waist (Smartphone),Total Acc,0.037634,9.8647,4
+UCI_HAR,uci_har,Deep_Learning,HybridCNNCfC,9ch,GradientExplainer,body_acc_x,Waist (Smartphone),Body Acc,1.371699,16.3429,2
+UCI_HAR,uci_har,Deep_Learning,HybridCNNCfC,9ch,GradientExplainer,body_acc_y,Waist (Smartphone),Body Acc,0.704451,8.3931,4
+UCI_HAR,uci_har,Deep_Learning,HybridCNNCfC,9ch,GradientExplainer,body_acc_z,Waist (Smartphone),Body Acc,0.661552,7.882,7
+UCI_HAR,uci_har,Deep_Learning,HybridCNNCfC,9ch,GradientExplainer,body_gyro_x,Waist (Smartphone),Body Gyro,0.409601,4.8801,9
+UCI_HAR,uci_har,Deep_Learning,HybridCNNCfC,9ch,GradientExplainer,body_gyro_y,Waist (Smartphone),Body Gyro,0.586552,6.9884,8
+UCI_HAR,uci_har,Deep_Learning,HybridCNNCfC,9ch,GradientExplainer,body_gyro_z,Waist (Smartphone),Body Gyro,0.687307,8.1888,5
+UCI_HAR,uci_har,Deep_Learning,HybridCNNCfC,9ch,GradientExplainer,total_acc_x,Waist (Smartphone),Total Acc,2.14517,25.5583,1
+UCI_HAR,uci_har,Deep_Learning,HybridCNNCfC,9ch,GradientExplainer,total_acc_y,Waist (Smartphone),Total Acc,1.14107,13.5951,3
+UCI_HAR,uci_har,Deep_Learning,HybridCNNCfC,9ch,GradientExplainer,total_acc_z,Waist (Smartphone),Total Acc,0.685844,8.1714,6
+UCI_HAR,uci_har,Deep_Learning_Check,HybridCNNCfC,9ch,KernelExplainer_ChannelMask,body_acc_x,Waist (Smartphone),Body Acc,0.088709,17.3322,3
+UCI_HAR,uci_har,Deep_Learning_Check,HybridCNNCfC,9ch,KernelExplainer_ChannelMask,body_acc_y,Waist (Smartphone),Body Acc,0.044,8.5967,4
+UCI_HAR,uci_har,Deep_Learning_Check,HybridCNNCfC,9ch,KernelExplainer_ChannelMask,body_acc_z,Waist (Smartphone),Body Acc,0.029574,5.7782,6
+UCI_HAR,uci_har,Deep_Learning_Check,HybridCNNCfC,9ch,KernelExplainer_ChannelMask,body_gyro_x,Waist (Smartphone),Body Gyro,0.017852,3.4879,9
+UCI_HAR,uci_har,Deep_Learning_Check,HybridCNNCfC,9ch,KernelExplainer_ChannelMask,body_gyro_y,Waist (Smartphone),Body Gyro,0.031716,6.1967,5
+UCI_HAR,uci_har,Deep_Learning_Check,HybridCNNCfC,9ch,KernelExplainer_ChannelMask,body_gyro_z,Waist (Smartphone),Body Gyro,0.02516,4.9159,8
+UCI_HAR,uci_har,Deep_Learning_Check,HybridCNNCfC,9ch,KernelExplainer_ChannelMask,total_acc_x,Waist (Smartphone),Total Acc,0.124838,24.3912,1
+UCI_HAR,uci_har,Deep_Learning_Check,HybridCNNCfC,9ch,KernelExplainer_ChannelMask,total_acc_y,Waist (Smartphone),Total Acc,0.121267,23.6935,2
+UCI_HAR,uci_har,Deep_Learning_Check,HybridCNNCfC,9ch,KernelExplainer_ChannelMask,total_acc_z,Waist (Smartphone),Total Acc,0.028701,5.6076,7
+mHealth,mhealth,Classical_ML,ExtraTrees,23ch,TreeExplainer,chest_acc_x,Chest Acc,Accelerometer,0.028084,11.0728,2
+mHealth,mhealth,Classical_ML,ExtraTrees,23ch,TreeExplainer,chest_acc_y,Chest Acc,Accelerometer,0.006804,2.6826,14
+mHealth,mhealth,Classical_ML,ExtraTrees,23ch,TreeExplainer,chest_acc_z,Chest Acc,Accelerometer,0.01619,6.3832,6
+mHealth,mhealth,Classical_ML,ExtraTrees,23ch,TreeExplainer,ecg_lead1,Chest ECG,ECG,0.000775,0.3058,22
+mHealth,mhealth,Classical_ML,ExtraTrees,23ch,TreeExplainer,ecg_lead2,Chest ECG,ECG,0.000713,0.2812,23
+mHealth,mhealth,Classical_ML,ExtraTrees,23ch,TreeExplainer,left_ankle_acc_x,Left Ankle IMU,Accelerometer,0.010236,4.0358,8
+mHealth,mhealth,Classical_ML,ExtraTrees,23ch,TreeExplainer,left_ankle_acc_y,Left Ankle IMU,Accelerometer,0.03022,11.9151,1
+mHealth,mhealth,Classical_ML,ExtraTrees,23ch,TreeExplainer,left_ankle_acc_z,Left Ankle IMU,Accelerometer,0.023291,9.1829,4
+mHealth,mhealth,Classical_ML,ExtraTrees,23ch,TreeExplainer,left_ankle_gyro_x,Left Ankle IMU,Gyroscope,0.005917,2.3328,16
+mHealth,mhealth,Classical_ML,ExtraTrees,23ch,TreeExplainer,left_ankle_gyro_y,Left Ankle IMU,Gyroscope,0.005977,2.3566,15
+mHealth,mhealth,Classical_ML,ExtraTrees,23ch,TreeExplainer,left_ankle_gyro_z,Left Ankle IMU,Gyroscope,0.008325,3.2821,12
+mHealth,mhealth,Classical_ML,ExtraTrees,23ch,TreeExplainer,left_ankle_mag_x,Left Ankle IMU,Magnetometer,0.022072,8.7024,5
+mHealth,mhealth,Classical_ML,ExtraTrees,23ch,TreeExplainer,left_ankle_mag_y,Left Ankle IMU,Magnetometer,0.008429,3.3234,11
+mHealth,mhealth,Classical_ML,ExtraTrees,23ch,TreeExplainer,left_ankle_mag_z,Left Ankle IMU,Magnetometer,0.004996,1.9697,19
+mHealth,mhealth,Classical_ML,ExtraTrees,23ch,TreeExplainer,right_arm_acc_x,Right Lower Arm IMU,Accelerometer,0.01232,4.8576,7
+mHealth,mhealth,Classical_ML,ExtraTrees,23ch,TreeExplainer,right_arm_acc_y,Right Lower Arm IMU,Accelerometer,0.024407,9.623,3
+mHealth,mhealth,Classical_ML,ExtraTrees,23ch,TreeExplainer,right_arm_acc_z,Right Lower Arm IMU,Accelerometer,0.009744,3.8419,9
+mHealth,mhealth,Classical_ML,ExtraTrees,23ch,TreeExplainer,right_arm_gyro_x,Right Lower Arm IMU,Gyroscope,0.004002,1.5777,20
+mHealth,mhealth,Classical_ML,ExtraTrees,23ch,TreeExplainer,right_arm_gyro_y,Right Lower Arm IMU,Gyroscope,0.007217,2.8454,13
+mHealth,mhealth,Classical_ML,ExtraTrees,23ch,TreeExplainer,right_arm_gyro_z,Right Lower Arm IMU,Gyroscope,0.003696,1.4571,21
+mHealth,mhealth,Classical_ML,ExtraTrees,23ch,TreeExplainer,right_arm_mag_x,Right Lower Arm IMU,Magnetometer,0.009616,3.7911,10
+mHealth,mhealth,Classical_ML,ExtraTrees,23ch,TreeExplainer,right_arm_mag_y,Right Lower Arm IMU,Magnetometer,0.005418,2.1363,17
+mHealth,mhealth,Classical_ML,ExtraTrees,23ch,TreeExplainer,right_arm_mag_z,Right Lower Arm IMU,Magnetometer,0.005183,2.0435,18
+mHealth,mhealth,Deep_Learning,HybridCNNCfC,23ch,GradientExplainer,chest_acc_x,Chest Acc,Accelerometer,1.133476,8.0263,3
+mHealth,mhealth,Deep_Learning,HybridCNNCfC,23ch,GradientExplainer,chest_acc_y,Chest Acc,Accelerometer,0.425362,3.0121,16
+mHealth,mhealth,Deep_Learning,HybridCNNCfC,23ch,GradientExplainer,chest_acc_z,Chest Acc,Accelerometer,0.577359,4.0884,10
+mHealth,mhealth,Deep_Learning,HybridCNNCfC,23ch,GradientExplainer,ecg_lead1,Chest ECG,ECG,0.225936,1.5999,21
+mHealth,mhealth,Deep_Learning,HybridCNNCfC,23ch,GradientExplainer,ecg_lead2,Chest ECG,ECG,0.212301,1.5033,22
+mHealth,mhealth,Deep_Learning,HybridCNNCfC,23ch,GradientExplainer,left_ankle_acc_x,Left Ankle IMU,Accelerometer,0.629725,4.4592,8
+mHealth,mhealth,Deep_Learning,HybridCNNCfC,23ch,GradientExplainer,left_ankle_acc_y,Left Ankle IMU,Accelerometer,1.067356,7.5581,4
+mHealth,mhealth,Deep_Learning,HybridCNNCfC,23ch,GradientExplainer,left_ankle_acc_z,Left Ankle IMU,Accelerometer,0.624001,4.4186,9
+mHealth,mhealth,Deep_Learning,HybridCNNCfC,23ch,GradientExplainer,left_ankle_gyro_x,Left Ankle IMU,Gyroscope,0.339083,2.4011,18
+mHealth,mhealth,Deep_Learning,HybridCNNCfC,23ch,GradientExplainer,left_ankle_gyro_y,Left Ankle IMU,Gyroscope,0.516226,3.6555,14
+mHealth,mhealth,Deep_Learning,HybridCNNCfC,23ch,GradientExplainer,left_ankle_gyro_z,Left Ankle IMU,Gyroscope,0.319066,2.2594,19
+mHealth,mhealth,Deep_Learning,HybridCNNCfC,23ch,GradientExplainer,left_ankle_mag_x,Left Ankle IMU,Magnetometer,1.224545,8.6712,2
+mHealth,mhealth,Deep_Learning,HybridCNNCfC,23ch,GradientExplainer,left_ankle_mag_y,Left Ankle IMU,Magnetometer,1.67969,11.8941,1
+mHealth,mhealth,Deep_Learning,HybridCNNCfC,23ch,GradientExplainer,left_ankle_mag_z,Left Ankle IMU,Magnetometer,0.733806,5.1962,6
+mHealth,mhealth,Deep_Learning,HybridCNNCfC,23ch,GradientExplainer,right_arm_acc_x,Right Lower Arm IMU,Accelerometer,0.522748,3.7017,12
+mHealth,mhealth,Deep_Learning,HybridCNNCfC,23ch,GradientExplainer,right_arm_acc_y,Right Lower Arm IMU,Accelerometer,0.431983,3.0589,15
+mHealth,mhealth,Deep_Learning,HybridCNNCfC,23ch,GradientExplainer,right_arm_acc_z,Right Lower Arm IMU,Accelerometer,0.821967,5.8205,5
+mHealth,mhealth,Deep_Learning,HybridCNNCfC,23ch,GradientExplainer,right_arm_gyro_x,Right Lower Arm IMU,Gyroscope,0.309327,2.1904,20
+mHealth,mhealth,Deep_Learning,HybridCNNCfC,23ch,GradientExplainer,right_arm_gyro_y,Right Lower Arm IMU,Gyroscope,0.529204,3.7474,11
+mHealth,mhealth,Deep_Learning,HybridCNNCfC,23ch,GradientExplainer,right_arm_gyro_z,Right Lower Arm IMU,Gyroscope,0.211023,1.4943,23
+mHealth,mhealth,Deep_Learning,HybridCNNCfC,23ch,GradientExplainer,right_arm_mag_x,Right Lower Arm IMU,Magnetometer,0.687857,4.8708,7
+mHealth,mhealth,Deep_Learning,HybridCNNCfC,23ch,GradientExplainer,right_arm_mag_y,Right Lower Arm IMU,Magnetometer,0.378631,2.6811,17
+mHealth,mhealth,Deep_Learning,HybridCNNCfC,23ch,GradientExplainer,right_arm_mag_z,Right Lower Arm IMU,Magnetometer,0.521326,3.6916,13
+mHealth,mhealth,Deep_Learning_Check,HybridCNNCfC,23ch,KernelExplainer_ChannelMask,chest_acc_x,Chest Acc,Accelerometer,0.02901,6.4591,3
+mHealth,mhealth,Deep_Learning_Check,HybridCNNCfC,23ch,KernelExplainer_ChannelMask,chest_acc_y,Chest Acc,Accelerometer,0.018474,4.1133,11
+mHealth,mhealth,Deep_Learning_Check,HybridCNNCfC,23ch,KernelExplainer_ChannelMask,chest_acc_z,Chest Acc,Accelerometer,0.02223,4.9494,9
+mHealth,mhealth,Deep_Learning_Check,HybridCNNCfC,23ch,KernelExplainer_ChannelMask,ecg_lead1,Chest ECG,ECG,0.013891,3.0927,19
+mHealth,mhealth,Deep_Learning_Check,HybridCNNCfC,23ch,KernelExplainer_ChannelMask,ecg_lead2,Chest ECG,ECG,0.013274,2.9554,21
+mHealth,mhealth,Deep_Learning_Check,HybridCNNCfC,23ch,KernelExplainer_ChannelMask,left_ankle_acc_x,Left Ankle IMU,Accelerometer,0.015672,3.4895,15
+mHealth,mhealth,Deep_Learning_Check,HybridCNNCfC,23ch,KernelExplainer_ChannelMask,left_ankle_acc_y,Left Ankle IMU,Accelerometer,0.023489,5.2298,8
+mHealth,mhealth,Deep_Learning_Check,HybridCNNCfC,23ch,KernelExplainer_ChannelMask,left_ankle_acc_z,Left Ankle IMU,Accelerometer,0.017671,3.9343,13
+mHealth,mhealth,Deep_Learning_Check,HybridCNNCfC,23ch,KernelExplainer_ChannelMask,left_ankle_gyro_x,Left Ankle IMU,Gyroscope,0.024746,5.5097,6
+mHealth,mhealth,Deep_Learning_Check,HybridCNNCfC,23ch,KernelExplainer_ChannelMask,left_ankle_gyro_y,Left Ankle IMU,Gyroscope,0.018464,4.111,12
+mHealth,mhealth,Deep_Learning_Check,HybridCNNCfC,23ch,KernelExplainer_ChannelMask,left_ankle_gyro_z,Left Ankle IMU,Gyroscope,0.018693,4.1619,10
+mHealth,mhealth,Deep_Learning_Check,HybridCNNCfC,23ch,KernelExplainer_ChannelMask,left_ankle_mag_x,Left Ankle IMU,Magnetometer,0.026843,5.9766,5
+mHealth,mhealth,Deep_Learning_Check,HybridCNNCfC,23ch,KernelExplainer_ChannelMask,left_ankle_mag_y,Left Ankle IMU,Magnetometer,0.029719,6.617,2
+mHealth,mhealth,Deep_Learning_Check,HybridCNNCfC,23ch,KernelExplainer_ChannelMask,left_ankle_mag_z,Left Ankle IMU,Magnetometer,0.014484,3.2248,17
+mHealth,mhealth,Deep_Learning_Check,HybridCNNCfC,23ch,KernelExplainer_ChannelMask,right_arm_acc_x,Right Lower Arm IMU,Accelerometer,0.016215,3.6102,14
+mHealth,mhealth,Deep_Learning_Check,HybridCNNCfC,23ch,KernelExplainer_ChannelMask,right_arm_acc_y,Right Lower Arm IMU,Accelerometer,0.0141,3.1394,18
+mHealth,mhealth,Deep_Learning_Check,HybridCNNCfC,23ch,KernelExplainer_ChannelMask,right_arm_acc_z,Right Lower Arm IMU,Accelerometer,0.033094,7.3684,1
+mHealth,mhealth,Deep_Learning_Check,HybridCNNCfC,23ch,KernelExplainer_ChannelMask,right_arm_gyro_x,Right Lower Arm IMU,Gyroscope,0.013435,2.9914,20
+mHealth,mhealth,Deep_Learning_Check,HybridCNNCfC,23ch,KernelExplainer_ChannelMask,right_arm_gyro_y,Right Lower Arm IMU,Gyroscope,0.024164,5.3801,7
+mHealth,mhealth,Deep_Learning_Check,HybridCNNCfC,23ch,KernelExplainer_ChannelMask,right_arm_gyro_z,Right Lower Arm IMU,Gyroscope,0.008247,1.8362,23
+mHealth,mhealth,Deep_Learning_Check,HybridCNNCfC,23ch,KernelExplainer_ChannelMask,right_arm_mag_x,Right Lower Arm IMU,Magnetometer,0.027803,6.1902,4
+mHealth,mhealth,Deep_Learning_Check,HybridCNNCfC,23ch,KernelExplainer_ChannelMask,right_arm_mag_y,Right Lower Arm IMU,Magnetometer,0.010088,2.246,22
+mHealth,mhealth,Deep_Learning_Check,HybridCNNCfC,23ch,KernelExplainer_ChannelMask,right_arm_mag_z,Right Lower Arm IMU,Magnetometer,0.015331,3.4135,16
+PAMAP2_Protocol,pamap2,Classical_ML,RandomForest,28ch +HR,TreeExplainer,heart_rate,Heart Rate,Heart Rate,0.009097,3.4005,11
+PAMAP2_Protocol,pamap2,Classical_ML,RandomForest,28ch +HR,TreeExplainer,hand_acc16g_x,Hand IMU,Accelerometer (16g),0.016193,6.0527,6
+PAMAP2_Protocol,pamap2,Classical_ML,RandomForest,28ch +HR,TreeExplainer,hand_acc16g_y,Hand IMU,Accelerometer (16g),0.017928,6.7013,5
+PAMAP2_Protocol,pamap2,Classical_ML,RandomForest,28ch +HR,TreeExplainer,hand_acc16g_z,Hand IMU,Accelerometer (16g),0.01471,5.4984,7
+PAMAP2_Protocol,pamap2,Classical_ML,RandomForest,28ch +HR,TreeExplainer,hand_gyro_x,Hand IMU,Gyroscope,0.005032,1.8808,22
+PAMAP2_Protocol,pamap2,Classical_ML,RandomForest,28ch +HR,TreeExplainer,hand_gyro_y,Hand IMU,Gyroscope,0.003881,1.4506,25
+PAMAP2_Protocol,pamap2,Classical_ML,RandomForest,28ch +HR,TreeExplainer,hand_gyro_z,Hand IMU,Gyroscope,0.005923,2.2138,17
+PAMAP2_Protocol,pamap2,Classical_ML,RandomForest,28ch +HR,TreeExplainer,hand_mag_x,Hand IMU,Magnetometer,0.0057,2.1308,19
+PAMAP2_Protocol,pamap2,Classical_ML,RandomForest,28ch +HR,TreeExplainer,hand_mag_y,Hand IMU,Magnetometer,0.001964,0.7343,28
+PAMAP2_Protocol,pamap2,Classical_ML,RandomForest,28ch +HR,TreeExplainer,hand_mag_z,Hand IMU,Magnetometer,0.002671,0.9983,27
+PAMAP2_Protocol,pamap2,Classical_ML,RandomForest,28ch +HR,TreeExplainer,chest_acc16g_x,Chest IMU,Accelerometer (16g),0.006231,2.3291,16
+PAMAP2_Protocol,pamap2,Classical_ML,RandomForest,28ch +HR,TreeExplainer,chest_acc16g_y,Chest IMU,Accelerometer (16g),0.020818,7.7818,3
+PAMAP2_Protocol,pamap2,Classical_ML,RandomForest,28ch +HR,TreeExplainer,chest_acc16g_z,Chest IMU,Accelerometer (16g),0.018965,7.089,4
+PAMAP2_Protocol,pamap2,Classical_ML,RandomForest,28ch +HR,TreeExplainer,chest_gyro_x,Chest IMU,Gyroscope,0.006886,2.5739,14
+PAMAP2_Protocol,pamap2,Classical_ML,RandomForest,28ch +HR,TreeExplainer,chest_gyro_y,Chest IMU,Gyroscope,0.007489,2.7994,13
+PAMAP2_Protocol,pamap2,Classical_ML,RandomForest,28ch +HR,TreeExplainer,chest_gyro_z,Chest IMU,Gyroscope,0.005363,2.0048,21
+PAMAP2_Protocol,pamap2,Classical_ML,RandomForest,28ch +HR,TreeExplainer,chest_mag_x,Chest IMU,Magnetometer,0.007579,2.8329,12
+PAMAP2_Protocol,pamap2,Classical_ML,RandomForest,28ch +HR,TreeExplainer,chest_mag_y,Chest IMU,Magnetometer,0.009208,3.4417,10
+PAMAP2_Protocol,pamap2,Classical_ML,RandomForest,28ch +HR,TreeExplainer,chest_mag_z,Chest IMU,Magnetometer,0.005464,2.0423,20
+PAMAP2_Protocol,pamap2,Classical_ML,RandomForest,28ch +HR,TreeExplainer,ankle_acc16g_x,Ankle IMU,Accelerometer (16g),0.025599,9.5688,1
+PAMAP2_Protocol,pamap2,Classical_ML,RandomForest,28ch +HR,TreeExplainer,ankle_acc16g_y,Ankle IMU,Accelerometer (16g),0.013223,4.9428,8
+PAMAP2_Protocol,pamap2,Classical_ML,RandomForest,28ch +HR,TreeExplainer,ankle_acc16g_z,Ankle IMU,Accelerometer (16g),0.00678,2.5344,15
+PAMAP2_Protocol,pamap2,Classical_ML,RandomForest,28ch +HR,TreeExplainer,ankle_gyro_x,Ankle IMU,Gyroscope,0.010564,3.9487,9
+PAMAP2_Protocol,pamap2,Classical_ML,RandomForest,28ch +HR,TreeExplainer,ankle_gyro_y,Ankle IMU,Gyroscope,0.005816,2.1738,18
+PAMAP2_Protocol,pamap2,Classical_ML,RandomForest,28ch +HR,TreeExplainer,ankle_gyro_z,Ankle IMU,Gyroscope,0.021815,8.1543,2
+PAMAP2_Protocol,pamap2,Classical_ML,RandomForest,28ch +HR,TreeExplainer,ankle_mag_x,Ankle IMU,Magnetometer,0.004944,1.8479,23
+PAMAP2_Protocol,pamap2,Classical_ML,RandomForest,28ch +HR,TreeExplainer,ankle_mag_y,Ankle IMU,Magnetometer,0.003038,1.1357,26
+PAMAP2_Protocol,pamap2,Classical_ML,RandomForest,28ch +HR,TreeExplainer,ankle_mag_z,Ankle IMU,Magnetometer,0.004647,1.737,24
+PAMAP2_Protocol,pamap2,Deep_Learning,HybridCNNCfC,27ch IMU,GradientExplainer,hand_acc16g_x,Hand IMU,Accelerometer (16g),0.633324,4.3233,7
+PAMAP2_Protocol,pamap2,Deep_Learning,HybridCNNCfC,27ch IMU,GradientExplainer,hand_acc16g_y,Hand IMU,Accelerometer (16g),0.701289,4.7873,6
+PAMAP2_Protocol,pamap2,Deep_Learning,HybridCNNCfC,27ch IMU,GradientExplainer,hand_acc16g_z,Hand IMU,Accelerometer (16g),0.557336,3.8046,11
+PAMAP2_Protocol,pamap2,Deep_Learning,HybridCNNCfC,27ch IMU,GradientExplainer,hand_gyro_x,Hand IMU,Gyroscope,0.312546,2.1336,25
+PAMAP2_Protocol,pamap2,Deep_Learning,HybridCNNCfC,27ch IMU,GradientExplainer,hand_gyro_y,Hand IMU,Gyroscope,0.401874,2.7434,19
+PAMAP2_Protocol,pamap2,Deep_Learning,HybridCNNCfC,27ch IMU,GradientExplainer,hand_gyro_z,Hand IMU,Gyroscope,0.412264,2.8143,18
+PAMAP2_Protocol,pamap2,Deep_Learning,HybridCNNCfC,27ch IMU,GradientExplainer,hand_mag_x,Hand IMU,Magnetometer,0.375655,2.5644,20
+PAMAP2_Protocol,pamap2,Deep_Learning,HybridCNNCfC,27ch IMU,GradientExplainer,hand_mag_y,Hand IMU,Magnetometer,0.300587,2.0519,27
+PAMAP2_Protocol,pamap2,Deep_Learning,HybridCNNCfC,27ch IMU,GradientExplainer,hand_mag_z,Hand IMU,Magnetometer,0.358481,2.4471,23
+PAMAP2_Protocol,pamap2,Deep_Learning,HybridCNNCfC,27ch IMU,GradientExplainer,chest_acc16g_x,Chest IMU,Accelerometer (16g),0.596536,4.0722,8
+PAMAP2_Protocol,pamap2,Deep_Learning,HybridCNNCfC,27ch IMU,GradientExplainer,chest_acc16g_y,Chest IMU,Accelerometer (16g),1.182696,8.0735,1
+PAMAP2_Protocol,pamap2,Deep_Learning,HybridCNNCfC,27ch IMU,GradientExplainer,chest_acc16g_z,Chest IMU,Accelerometer (16g),1.028482,7.0208,2
+PAMAP2_Protocol,pamap2,Deep_Learning,HybridCNNCfC,27ch IMU,GradientExplainer,chest_gyro_x,Chest IMU,Gyroscope,0.372927,2.5457,21
+PAMAP2_Protocol,pamap2,Deep_Learning,HybridCNNCfC,27ch IMU,GradientExplainer,chest_gyro_y,Chest IMU,Gyroscope,0.361945,2.4708,22
+PAMAP2_Protocol,pamap2,Deep_Learning,HybridCNNCfC,27ch IMU,GradientExplainer,chest_gyro_z,Chest IMU,Gyroscope,0.347899,2.3749,24
+PAMAP2_Protocol,pamap2,Deep_Learning,HybridCNNCfC,27ch IMU,GradientExplainer,chest_mag_x,Chest IMU,Magnetometer,0.536323,3.6611,13
+PAMAP2_Protocol,pamap2,Deep_Learning,HybridCNNCfC,27ch IMU,GradientExplainer,chest_mag_y,Chest IMU,Magnetometer,0.566358,3.8662,10
+PAMAP2_Protocol,pamap2,Deep_Learning,HybridCNNCfC,27ch IMU,GradientExplainer,chest_mag_z,Chest IMU,Magnetometer,0.776567,5.3011,4
+PAMAP2_Protocol,pamap2,Deep_Learning,HybridCNNCfC,27ch IMU,GradientExplainer,ankle_acc16g_x,Ankle IMU,Accelerometer (16g),0.725375,4.9517,5
+PAMAP2_Protocol,pamap2,Deep_Learning,HybridCNNCfC,27ch IMU,GradientExplainer,ankle_acc16g_y,Ankle IMU,Accelerometer (16g),0.56783,3.8762,9
+PAMAP2_Protocol,pamap2,Deep_Learning,HybridCNNCfC,27ch IMU,GradientExplainer,ankle_acc16g_z,Ankle IMU,Accelerometer (16g),0.412802,2.818,17
+PAMAP2_Protocol,pamap2,Deep_Learning,HybridCNNCfC,27ch IMU,GradientExplainer,ankle_gyro_x,Ankle IMU,Gyroscope,0.443653,3.0286,16
+PAMAP2_Protocol,pamap2,Deep_Learning,HybridCNNCfC,27ch IMU,GradientExplainer,ankle_gyro_y,Ankle IMU,Gyroscope,0.306018,2.089,26
+PAMAP2_Protocol,pamap2,Deep_Learning,HybridCNNCfC,27ch IMU,GradientExplainer,ankle_gyro_z,Ankle IMU,Gyroscope,0.826476,5.6418,3
+PAMAP2_Protocol,pamap2,Deep_Learning,HybridCNNCfC,27ch IMU,GradientExplainer,ankle_mag_x,Ankle IMU,Magnetometer,0.511272,3.4901,14
+PAMAP2_Protocol,pamap2,Deep_Learning,HybridCNNCfC,27ch IMU,GradientExplainer,ankle_mag_y,Ankle IMU,Magnetometer,0.49464,3.3766,15
+PAMAP2_Protocol,pamap2,Deep_Learning,HybridCNNCfC,27ch IMU,GradientExplainer,ankle_mag_z,Ankle IMU,Magnetometer,0.537876,3.6717,12
+PAMAP2_Protocol,pamap2,Deep_Learning_Check,HybridCNNCfC,27ch IMU,KernelExplainer_ChannelMask,hand_acc16g_x,Hand IMU,Accelerometer (16g),0.03063,5.5943,4
+PAMAP2_Protocol,pamap2,Deep_Learning_Check,HybridCNNCfC,27ch IMU,KernelExplainer_ChannelMask,hand_acc16g_y,Hand IMU,Accelerometer (16g),0.025424,4.6435,7
+PAMAP2_Protocol,pamap2,Deep_Learning_Check,HybridCNNCfC,27ch IMU,KernelExplainer_ChannelMask,hand_acc16g_z,Hand IMU,Accelerometer (16g),0.025206,4.6038,8
+PAMAP2_Protocol,pamap2,Deep_Learning_Check,HybridCNNCfC,27ch IMU,KernelExplainer_ChannelMask,hand_gyro_x,Hand IMU,Gyroscope,0.013108,2.3941,23
+PAMAP2_Protocol,pamap2,Deep_Learning_Check,HybridCNNCfC,27ch IMU,KernelExplainer_ChannelMask,hand_gyro_y,Hand IMU,Gyroscope,0.012252,2.2378,26
+PAMAP2_Protocol,pamap2,Deep_Learning_Check,HybridCNNCfC,27ch IMU,KernelExplainer_ChannelMask,hand_gyro_z,Hand IMU,Gyroscope,0.010461,1.9106,27
+PAMAP2_Protocol,pamap2,Deep_Learning_Check,HybridCNNCfC,27ch IMU,KernelExplainer_ChannelMask,hand_mag_x,Hand IMU,Magnetometer,0.026389,4.8198,6
+PAMAP2_Protocol,pamap2,Deep_Learning_Check,HybridCNNCfC,27ch IMU,KernelExplainer_ChannelMask,hand_mag_y,Hand IMU,Magnetometer,0.016112,2.9428,17
+PAMAP2_Protocol,pamap2,Deep_Learning_Check,HybridCNNCfC,27ch IMU,KernelExplainer_ChannelMask,hand_mag_z,Hand IMU,Magnetometer,0.018231,3.3298,14
+PAMAP2_Protocol,pamap2,Deep_Learning_Check,HybridCNNCfC,27ch IMU,KernelExplainer_ChannelMask,chest_acc16g_x,Chest IMU,Accelerometer (16g),0.023676,4.3243,10
+PAMAP2_Protocol,pamap2,Deep_Learning_Check,HybridCNNCfC,27ch IMU,KernelExplainer_ChannelMask,chest_acc16g_y,Chest IMU,Accelerometer (16g),0.030921,5.6474,3
+PAMAP2_Protocol,pamap2,Deep_Learning_Check,HybridCNNCfC,27ch IMU,KernelExplainer_ChannelMask,chest_acc16g_z,Chest IMU,Accelerometer (16g),0.034816,6.3588,1
+PAMAP2_Protocol,pamap2,Deep_Learning_Check,HybridCNNCfC,27ch IMU,KernelExplainer_ChannelMask,chest_gyro_x,Chest IMU,Gyroscope,0.012842,2.3456,24
+PAMAP2_Protocol,pamap2,Deep_Learning_Check,HybridCNNCfC,27ch IMU,KernelExplainer_ChannelMask,chest_gyro_y,Chest IMU,Gyroscope,0.013767,2.5144,21
+PAMAP2_Protocol,pamap2,Deep_Learning_Check,HybridCNNCfC,27ch IMU,KernelExplainer_ChannelMask,chest_gyro_z,Chest IMU,Gyroscope,0.016105,2.9414,18
+PAMAP2_Protocol,pamap2,Deep_Learning_Check,HybridCNNCfC,27ch IMU,KernelExplainer_ChannelMask,chest_mag_x,Chest IMU,Magnetometer,0.023995,4.3825,9
+PAMAP2_Protocol,pamap2,Deep_Learning_Check,HybridCNNCfC,27ch IMU,KernelExplainer_ChannelMask,chest_mag_y,Chest IMU,Magnetometer,0.021053,3.8451,12
+PAMAP2_Protocol,pamap2,Deep_Learning_Check,HybridCNNCfC,27ch IMU,KernelExplainer_ChannelMask,chest_mag_z,Chest IMU,Magnetometer,0.034118,6.2315,2
+PAMAP2_Protocol,pamap2,Deep_Learning_Check,HybridCNNCfC,27ch IMU,KernelExplainer_ChannelMask,ankle_acc16g_x,Ankle IMU,Accelerometer (16g),0.013679,2.4984,22
+PAMAP2_Protocol,pamap2,Deep_Learning_Check,HybridCNNCfC,27ch IMU,KernelExplainer_ChannelMask,ankle_acc16g_y,Ankle IMU,Accelerometer (16g),0.014642,2.6743,19
+PAMAP2_Protocol,pamap2,Deep_Learning_Check,HybridCNNCfC,27ch IMU,KernelExplainer_ChannelMask,ankle_acc16g_z,Ankle IMU,Accelerometer (16g),0.016963,3.0982,15
+PAMAP2_Protocol,pamap2,Deep_Learning_Check,HybridCNNCfC,27ch IMU,KernelExplainer_ChannelMask,ankle_gyro_x,Ankle IMU,Gyroscope,0.014128,2.5803,20
+PAMAP2_Protocol,pamap2,Deep_Learning_Check,HybridCNNCfC,27ch IMU,KernelExplainer_ChannelMask,ankle_gyro_y,Ankle IMU,Gyroscope,0.012255,2.2382,25
+PAMAP2_Protocol,pamap2,Deep_Learning_Check,HybridCNNCfC,27ch IMU,KernelExplainer_ChannelMask,ankle_gyro_z,Ankle IMU,Gyroscope,0.029317,5.3545,5
+PAMAP2_Protocol,pamap2,Deep_Learning_Check,HybridCNNCfC,27ch IMU,KernelExplainer_ChannelMask,ankle_mag_x,Ankle IMU,Magnetometer,0.019727,3.6031,13
+PAMAP2_Protocol,pamap2,Deep_Learning_Check,HybridCNNCfC,27ch IMU,KernelExplainer_ChannelMask,ankle_mag_y,Ankle IMU,Magnetometer,0.016345,2.9853,16
+PAMAP2_Protocol,pamap2,Deep_Learning_Check,HybridCNNCfC,27ch IMU,KernelExplainer_ChannelMask,ankle_mag_z,Ankle IMU,Magnetometer,0.021354,3.9001,11
+PAMAP2_Protocol,pamap2,Deep_Learning_HR,HybridCNNCfC,28ch +HR,GradientExplainer,heart_rate,Heart Rate,Heart Rate,1.145019,7.8135,1
+PAMAP2_Protocol,pamap2,Deep_Learning_HR,HybridCNNCfC,28ch +HR,GradientExplainer,hand_acc16g_x,Hand IMU,Accelerometer (16g),0.669464,4.5684,5
+PAMAP2_Protocol,pamap2,Deep_Learning_HR,HybridCNNCfC,28ch +HR,GradientExplainer,hand_acc16g_y,Hand IMU,Accelerometer (16g),0.50832,3.4687,12
+PAMAP2_Protocol,pamap2,Deep_Learning_HR,HybridCNNCfC,28ch +HR,GradientExplainer,hand_acc16g_z,Hand IMU,Accelerometer (16g),0.475148,3.2424,15
+PAMAP2_Protocol,pamap2,Deep_Learning_HR,HybridCNNCfC,28ch +HR,GradientExplainer,hand_gyro_x,Hand IMU,Gyroscope,0.351148,2.3962,23
+PAMAP2_Protocol,pamap2,Deep_Learning_HR,HybridCNNCfC,28ch +HR,GradientExplainer,hand_gyro_y,Hand IMU,Gyroscope,0.354427,2.4186,22
+PAMAP2_Protocol,pamap2,Deep_Learning_HR,HybridCNNCfC,28ch +HR,GradientExplainer,hand_gyro_z,Hand IMU,Gyroscope,0.403742,2.7551,19
+PAMAP2_Protocol,pamap2,Deep_Learning_HR,HybridCNNCfC,28ch +HR,GradientExplainer,hand_mag_x,Hand IMU,Magnetometer,0.365424,2.4936,21
+PAMAP2_Protocol,pamap2,Deep_Learning_HR,HybridCNNCfC,28ch +HR,GradientExplainer,hand_mag_y,Hand IMU,Magnetometer,0.267634,1.8263,28
+PAMAP2_Protocol,pamap2,Deep_Learning_HR,HybridCNNCfC,28ch +HR,GradientExplainer,hand_mag_z,Hand IMU,Magnetometer,0.336603,2.297,26
+PAMAP2_Protocol,pamap2,Deep_Learning_HR,HybridCNNCfC,28ch +HR,GradientExplainer,chest_acc16g_x,Chest IMU,Accelerometer (16g),0.546437,3.7289,9
+PAMAP2_Protocol,pamap2,Deep_Learning_HR,HybridCNNCfC,28ch +HR,GradientExplainer,chest_acc16g_y,Chest IMU,Accelerometer (16g),0.72778,4.9663,3
+PAMAP2_Protocol,pamap2,Deep_Learning_HR,HybridCNNCfC,28ch +HR,GradientExplainer,chest_acc16g_z,Chest IMU,Accelerometer (16g),1.122713,7.6613,2
+PAMAP2_Protocol,pamap2,Deep_Learning_HR,HybridCNNCfC,28ch +HR,GradientExplainer,chest_gyro_x,Chest IMU,Gyroscope,0.490346,3.3461,14
+PAMAP2_Protocol,pamap2,Deep_Learning_HR,HybridCNNCfC,28ch +HR,GradientExplainer,chest_gyro_y,Chest IMU,Gyroscope,0.330781,2.2572,27
+PAMAP2_Protocol,pamap2,Deep_Learning_HR,HybridCNNCfC,28ch +HR,GradientExplainer,chest_gyro_z,Chest IMU,Gyroscope,0.34202,2.3339,25
+PAMAP2_Protocol,pamap2,Deep_Learning_HR,HybridCNNCfC,28ch +HR,GradientExplainer,chest_mag_x,Chest IMU,Magnetometer,0.645613,4.4056,7
+PAMAP2_Protocol,pamap2,Deep_Learning_HR,HybridCNNCfC,28ch +HR,GradientExplainer,chest_mag_y,Chest IMU,Magnetometer,0.421506,2.8763,18
+PAMAP2_Protocol,pamap2,Deep_Learning_HR,HybridCNNCfC,28ch +HR,GradientExplainer,chest_mag_z,Chest IMU,Magnetometer,0.665397,4.5406,6
+PAMAP2_Protocol,pamap2,Deep_Learning_HR,HybridCNNCfC,28ch +HR,GradientExplainer,ankle_acc16g_x,Ankle IMU,Accelerometer (16g),0.68213,4.6548,4
+PAMAP2_Protocol,pamap2,Deep_Learning_HR,HybridCNNCfC,28ch +HR,GradientExplainer,ankle_acc16g_y,Ankle IMU,Accelerometer (16g),0.450077,3.0713,16
+PAMAP2_Protocol,pamap2,Deep_Learning_HR,HybridCNNCfC,28ch +HR,GradientExplainer,ankle_acc16g_z,Ankle IMU,Accelerometer (16g),0.543877,3.7114,10
+PAMAP2_Protocol,pamap2,Deep_Learning_HR,HybridCNNCfC,28ch +HR,GradientExplainer,ankle_gyro_x,Ankle IMU,Gyroscope,0.429205,2.9289,17
+PAMAP2_Protocol,pamap2,Deep_Learning_HR,HybridCNNCfC,28ch +HR,GradientExplainer,ankle_gyro_y,Ankle IMU,Gyroscope,0.37386,2.5512,20
+PAMAP2_Protocol,pamap2,Deep_Learning_HR,HybridCNNCfC,28ch +HR,GradientExplainer,ankle_gyro_z,Ankle IMU,Gyroscope,0.643029,4.388,8
+PAMAP2_Protocol,pamap2,Deep_Learning_HR,HybridCNNCfC,28ch +HR,GradientExplainer,ankle_mag_x,Ankle IMU,Magnetometer,0.515,3.5143,11
+PAMAP2_Protocol,pamap2,Deep_Learning_HR,HybridCNNCfC,28ch +HR,GradientExplainer,ankle_mag_y,Ankle IMU,Magnetometer,0.346795,2.3665,24
+PAMAP2_Protocol,pamap2,Deep_Learning_HR,HybridCNNCfC,28ch +HR,GradientExplainer,ankle_mag_z,Ankle IMU,Magnetometer,0.500816,3.4175,13
+PAMAP2_Protocol,pamap2,Deep_Learning_HR_Check,HybridCNNCfC,28ch +HR,KernelExplainer_ChannelMask,heart_rate,Heart Rate,Heart Rate,0.055098,9.9818,1
+PAMAP2_Protocol,pamap2,Deep_Learning_HR_Check,HybridCNNCfC,28ch +HR,KernelExplainer_ChannelMask,hand_acc16g_x,Hand IMU,Accelerometer (16g),0.018447,3.3419,11
+PAMAP2_Protocol,pamap2,Deep_Learning_HR_Check,HybridCNNCfC,28ch +HR,KernelExplainer_ChannelMask,hand_acc16g_y,Hand IMU,Accelerometer (16g),0.012891,2.3354,20
+PAMAP2_Protocol,pamap2,Deep_Learning_HR_Check,HybridCNNCfC,28ch +HR,KernelExplainer_ChannelMask,hand_acc16g_z,Hand IMU,Accelerometer (16g),0.023998,4.3476,8
+PAMAP2_Protocol,pamap2,Deep_Learning_HR_Check,HybridCNNCfC,28ch +HR,KernelExplainer_ChannelMask,hand_gyro_x,Hand IMU,Gyroscope,0.012774,2.3143,22
+PAMAP2_Protocol,pamap2,Deep_Learning_HR_Check,HybridCNNCfC,28ch +HR,KernelExplainer_ChannelMask,hand_gyro_y,Hand IMU,Gyroscope,0.013175,2.3868,19
+PAMAP2_Protocol,pamap2,Deep_Learning_HR_Check,HybridCNNCfC,28ch +HR,KernelExplainer_ChannelMask,hand_gyro_z,Hand IMU,Gyroscope,0.009462,1.7142,28
+PAMAP2_Protocol,pamap2,Deep_Learning_HR_Check,HybridCNNCfC,28ch +HR,KernelExplainer_ChannelMask,hand_mag_x,Hand IMU,Magnetometer,0.02419,4.3823,7
+PAMAP2_Protocol,pamap2,Deep_Learning_HR_Check,HybridCNNCfC,28ch +HR,KernelExplainer_ChannelMask,hand_mag_y,Hand IMU,Magnetometer,0.010094,1.8287,26
+PAMAP2_Protocol,pamap2,Deep_Learning_HR_Check,HybridCNNCfC,28ch +HR,KernelExplainer_ChannelMask,hand_mag_z,Hand IMU,Magnetometer,0.017037,3.0866,13
+PAMAP2_Protocol,pamap2,Deep_Learning_HR_Check,HybridCNNCfC,28ch +HR,KernelExplainer_ChannelMask,chest_acc16g_x,Chest IMU,Accelerometer (16g),0.028246,5.1173,4
+PAMAP2_Protocol,pamap2,Deep_Learning_HR_Check,HybridCNNCfC,28ch +HR,KernelExplainer_ChannelMask,chest_acc16g_y,Chest IMU,Accelerometer (16g),0.0204,3.6957,10
+PAMAP2_Protocol,pamap2,Deep_Learning_HR_Check,HybridCNNCfC,28ch +HR,KernelExplainer_ChannelMask,chest_acc16g_z,Chest IMU,Accelerometer (16g),0.044236,8.0139,2
+PAMAP2_Protocol,pamap2,Deep_Learning_HR_Check,HybridCNNCfC,28ch +HR,KernelExplainer_ChannelMask,chest_gyro_x,Chest IMU,Gyroscope,0.015578,2.8221,16
+PAMAP2_Protocol,pamap2,Deep_Learning_HR_Check,HybridCNNCfC,28ch +HR,KernelExplainer_ChannelMask,chest_gyro_y,Chest IMU,Gyroscope,0.012051,2.1831,23
+PAMAP2_Protocol,pamap2,Deep_Learning_HR_Check,HybridCNNCfC,28ch +HR,KernelExplainer_ChannelMask,chest_gyro_z,Chest IMU,Gyroscope,0.011362,2.0584,25
+PAMAP2_Protocol,pamap2,Deep_Learning_HR_Check,HybridCNNCfC,28ch +HR,KernelExplainer_ChannelMask,chest_mag_x,Chest IMU,Magnetometer,0.022378,4.0541,9
+PAMAP2_Protocol,pamap2,Deep_Learning_HR_Check,HybridCNNCfC,28ch +HR,KernelExplainer_ChannelMask,chest_mag_y,Chest IMU,Magnetometer,0.014734,2.6693,17
+PAMAP2_Protocol,pamap2,Deep_Learning_HR_Check,HybridCNNCfC,28ch +HR,KernelExplainer_ChannelMask,chest_mag_z,Chest IMU,Magnetometer,0.037572,6.8067,3
+PAMAP2_Protocol,pamap2,Deep_Learning_HR_Check,HybridCNNCfC,28ch +HR,KernelExplainer_ChannelMask,ankle_acc16g_x,Ankle IMU,Accelerometer (16g),0.014536,2.6334,18
+PAMAP2_Protocol,pamap2,Deep_Learning_HR_Check,HybridCNNCfC,28ch +HR,KernelExplainer_ChannelMask,ankle_acc16g_y,Ankle IMU,Accelerometer (16g),0.009988,1.8095,27
+PAMAP2_Protocol,pamap2,Deep_Learning_HR_Check,HybridCNNCfC,28ch +HR,KernelExplainer_ChannelMask,ankle_acc16g_z,Ankle IMU,Accelerometer (16g),0.015581,2.8227,15
+PAMAP2_Protocol,pamap2,Deep_Learning_HR_Check,HybridCNNCfC,28ch +HR,KernelExplainer_ChannelMask,ankle_gyro_x,Ankle IMU,Gyroscope,0.011374,2.0606,24
+PAMAP2_Protocol,pamap2,Deep_Learning_HR_Check,HybridCNNCfC,28ch +HR,KernelExplainer_ChannelMask,ankle_gyro_y,Ankle IMU,Gyroscope,0.012868,2.3312,21
+PAMAP2_Protocol,pamap2,Deep_Learning_HR_Check,HybridCNNCfC,28ch +HR,KernelExplainer_ChannelMask,ankle_gyro_z,Ankle IMU,Gyroscope,0.025309,4.585,5
+PAMAP2_Protocol,pamap2,Deep_Learning_HR_Check,HybridCNNCfC,28ch +HR,KernelExplainer_ChannelMask,ankle_mag_x,Ankle IMU,Magnetometer,0.01663,3.0128,14
+PAMAP2_Protocol,pamap2,Deep_Learning_HR_Check,HybridCNNCfC,28ch +HR,KernelExplainer_ChannelMask,ankle_mag_y,Ankle IMU,Magnetometer,0.017315,3.1368,12
+PAMAP2_Protocol,pamap2,Deep_Learning_HR_Check,HybridCNNCfC,28ch +HR,KernelExplainer_ChannelMask,ankle_mag_z,Ankle IMU,Magnetometer,0.024661,4.4677,6

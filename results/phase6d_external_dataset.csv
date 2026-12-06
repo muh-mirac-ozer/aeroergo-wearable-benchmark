@@ -1,0 +1,6 @@
+dataset,model,representation,val_macro_f1,macro_f1,balanced_accuracy,basic6_macro_f1,transition6_macro_f1,transition6_min_recall,latency_e2e_p50_ms,num_params,model_size_kb
+UCI_HAPT_12,ExtraTrees,extracted_features (64x6),0.670405,0.772244,0.757308,0.909794,0.634695,0.4375,2.7458,652800,102092.43
+UCI_HAPT_12,LinearSVC,extracted_features (64x6),0.657579,0.718035,0.730986,0.904101,0.531969,0.429688,0.1743,1020,8.89
+UCI_HAPT_12,LinearSVC (561),official_561_tabular (128x9),0.716782,0.840056,0.838954,0.937066,0.743046,0.65625,0.0268,6744,53.61
+UCI_HAPT_12,HybridCNNCfC,raw_timeseries (64x6),0.694286,0.686324,0.732761,0.89411,0.478539,0.265625,2.0509,22993,104.34
+UCI_HAPT_12,TinyHAR,raw_timeseries (64x6),0.698491,0.769211,0.788439,0.923021,0.615401,0.493506,0.4144,15613,75.71

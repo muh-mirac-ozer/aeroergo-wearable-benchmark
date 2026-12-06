@@ -1,0 +1,13 @@
+dataset,model,scaler,include_hr,pruned_magnetometer,channel_config,n_channels,weight_strategy,val_macro_f1,accuracy,balanced_accuracy,macro_f1,min_class_recall,min_class_name,latency_e2e_p50_ms,latency_pred_p50_ms,num_params,model_size_kb,train_time_sec,delta_macro_f1_vs_full
+mHealth,ExtraTrees,standard,False,False,23ch (Full),23,effective_number,0.995375,0.999034,0.999113,0.999113,0.989362,Walking,2.5683,2.3241,43502,6892.56,0.19,0.0
+mHealth,ExtraTrees,standard,False,True,17ch (No Mag),17,effective_number,0.993549,0.998068,0.998227,0.998227,0.978723,Walking,2.5429,2.3168,45966,7274.45,0.17,-0.000886
+mHealth,HybridCNNCfC,robust,False,False,23ch (Full),23,effective_number,0.914065,0.87343,0.878972,0.866994,0.397727,Knees bending (crouching),3.1119,3.1007,25713,114.96,48.6,0.0
+mHealth,HybridCNNCfC,robust,False,True,17ch (No Mag),17,effective_number,0.647538,0.82029,0.825189,0.816274,0.272727,Knees bending (crouching),3.1042,3.0882,24753,111.21,20.5,-0.05072
+PAMAP2_Protocol,RandomForest,standard,False,False,27ch (IMU Full),27,effective_number,0.873107,0.916618,0.907646,0.912781,0.67316,standing,2.6716,2.3381,187184,29342.87,5.59,0.0
+PAMAP2_Protocol,RandomForest,standard,False,True,18ch (IMU No Mag),18,effective_number,0.906822,0.891334,0.887034,0.893003,0.731602,standing,2.75,2.4471,228756,35835.38,4.48,-0.019778
+PAMAP2_Protocol,HybridCNNCfC,standard,False,False,27ch (IMU Full),27,effective_number,0.722454,0.808338,0.803206,0.794678,0.34632,standing,5.5811,5.5524,26353,117.46,274.88,0.0
+PAMAP2_Protocol,HybridCNNCfC,standard,False,True,18ch (IMU No Mag),18,effective_number,0.724047,0.786914,0.79224,0.78855,0.5671,standing,5.4191,5.397,24913,111.84,100.0,-0.006128
+PAMAP2_Protocol,RandomForest,standard,True,False,28ch (IMU+HR Full),28,effective_number,0.924877,0.924532,0.915769,0.921283,0.74026,standing,3.2967,2.8508,181882,28514.43,7.18,0.0
+PAMAP2_Protocol,RandomForest,standard,True,True,19ch (IMU+HR No Mag),19,effective_number,0.908032,0.897124,0.892611,0.896379,0.71645,standing,3.6107,3.1831,213250,33415.68,8.0,-0.024904
+PAMAP2_Protocol,HybridCNNCfC,standard,True,False,28ch (IMU+HR Full),28,effective_number,0.709576,0.852152,0.842011,0.831948,0.274892,standing,4.9269,4.9052,26513,118.09,258.16,0.0
+PAMAP2_Protocol,HybridCNNCfC,standard,True,True,19ch (IMU+HR No Mag),19,effective_number,0.728829,0.833044,0.828193,0.82543,0.621212,standing,5.115,5.0896,25073,112.46,131.27,-0.006518

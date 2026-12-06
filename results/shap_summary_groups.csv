@@ -1,0 +1,55 @@
+dataset_key,dataset,model_family,model_name,channel_tag,explainer,group_type,group_name,importance_pct
+uci_har,UCI_HAR,Classical_ML,ExtraTrees,9ch,TreeExplainer,anatomical_region,Waist (Smartphone),100.0
+uci_har,UCI_HAR,Classical_ML,ExtraTrees,9ch,TreeExplainer,sensor_modality,Total Acc,53.2293
+uci_har,UCI_HAR,Classical_ML,ExtraTrees,9ch,TreeExplainer,sensor_modality,Body Acc,29.0664
+uci_har,UCI_HAR,Classical_ML,ExtraTrees,9ch,TreeExplainer,sensor_modality,Body Gyro,17.7043
+uci_har,UCI_HAR,Deep_Learning,HybridCNNCfC,9ch,GradientExplainer,anatomical_region,Waist (Smartphone),100.0001
+uci_har,UCI_HAR,Deep_Learning,HybridCNNCfC,9ch,GradientExplainer,sensor_modality,Total Acc,47.3248
+uci_har,UCI_HAR,Deep_Learning,HybridCNNCfC,9ch,GradientExplainer,sensor_modality,Body Acc,32.618
+uci_har,UCI_HAR,Deep_Learning,HybridCNNCfC,9ch,GradientExplainer,sensor_modality,Body Gyro,20.0573
+mhealth,mHealth,Classical_ML,ExtraTrees,23ch,TreeExplainer,anatomical_region,Left Ankle IMU,47.1008
+mhealth,mHealth,Classical_ML,ExtraTrees,23ch,TreeExplainer,anatomical_region,Right Lower Arm IMU,32.1736
+mhealth,mHealth,Classical_ML,ExtraTrees,23ch,TreeExplainer,anatomical_region,Chest Acc,20.1386
+mhealth,mHealth,Classical_ML,ExtraTrees,23ch,TreeExplainer,anatomical_region,Chest ECG,0.587
+mhealth,mHealth,Classical_ML,ExtraTrees,23ch,TreeExplainer,sensor_modality,Accelerometer,63.5949
+mhealth,mHealth,Classical_ML,ExtraTrees,23ch,TreeExplainer,sensor_modality,Magnetometer,21.9664
+mhealth,mHealth,Classical_ML,ExtraTrees,23ch,TreeExplainer,sensor_modality,Gyroscope,13.8517
+mhealth,mHealth,Classical_ML,ExtraTrees,23ch,TreeExplainer,sensor_modality,ECG,0.587
+mhealth,mHealth,Deep_Learning,HybridCNNCfC,23ch,GradientExplainer,anatomical_region,Left Ankle IMU,50.5134
+mhealth,mHealth,Deep_Learning,HybridCNNCfC,23ch,GradientExplainer,anatomical_region,Right Lower Arm IMU,31.2567
+mhealth,mHealth,Deep_Learning,HybridCNNCfC,23ch,GradientExplainer,anatomical_region,Chest Acc,15.1268
+mhealth,mHealth,Deep_Learning,HybridCNNCfC,23ch,GradientExplainer,anatomical_region,Chest ECG,3.1032
+mhealth,mHealth,Deep_Learning,HybridCNNCfC,23ch,GradientExplainer,sensor_modality,Accelerometer,44.1438
+mhealth,mHealth,Deep_Learning,HybridCNNCfC,23ch,GradientExplainer,sensor_modality,Magnetometer,37.005
+mhealth,mHealth,Deep_Learning,HybridCNNCfC,23ch,GradientExplainer,sensor_modality,Gyroscope,15.7481
+mhealth,mHealth,Deep_Learning,HybridCNNCfC,23ch,GradientExplainer,sensor_modality,ECG,3.1032
+pamap2,PAMAP2_Protocol,Classical_ML,RandomForest,28ch +HR,TreeExplainer,anatomical_region,Ankle IMU,36.0434
+pamap2,PAMAP2_Protocol,Classical_ML,RandomForest,28ch +HR,TreeExplainer,anatomical_region,Chest IMU,32.8949
+pamap2,PAMAP2_Protocol,Classical_ML,RandomForest,28ch +HR,TreeExplainer,anatomical_region,Hand IMU,27.661
+pamap2,PAMAP2_Protocol,Classical_ML,RandomForest,28ch +HR,TreeExplainer,anatomical_region,Heart Rate,3.4005
+pamap2,PAMAP2_Protocol,Classical_ML,RandomForest,28ch +HR,TreeExplainer,sensor_modality,Accelerometer (16g),52.4983
+pamap2,PAMAP2_Protocol,Classical_ML,RandomForest,28ch +HR,TreeExplainer,sensor_modality,Gyroscope,27.2001
+pamap2,PAMAP2_Protocol,Classical_ML,RandomForest,28ch +HR,TreeExplainer,sensor_modality,Magnetometer,16.9009
+pamap2,PAMAP2_Protocol,Classical_ML,RandomForest,28ch +HR,TreeExplainer,sensor_modality,Heart Rate,3.4005
+pamap2,PAMAP2_Protocol,Deep_Learning,HybridCNNCfC,27ch IMU,GradientExplainer,anatomical_region,Chest IMU,39.3863
+pamap2,PAMAP2_Protocol,Deep_Learning,HybridCNNCfC,27ch IMU,GradientExplainer,anatomical_region,Ankle IMU,32.9437
+pamap2,PAMAP2_Protocol,Deep_Learning,HybridCNNCfC,27ch IMU,GradientExplainer,anatomical_region,Hand IMU,27.6699
+pamap2,PAMAP2_Protocol,Deep_Learning,HybridCNNCfC,27ch IMU,GradientExplainer,sensor_modality,Accelerometer (16g),43.7276
+pamap2,PAMAP2_Protocol,Deep_Learning,HybridCNNCfC,27ch IMU,GradientExplainer,sensor_modality,Magnetometer,30.4302
+pamap2,PAMAP2_Protocol,Deep_Learning,HybridCNNCfC,27ch IMU,GradientExplainer,sensor_modality,Gyroscope,25.8421
+pamap2,PAMAP2_Protocol,Deep_Learning_HR,HybridCNNCfC,28ch +HR,GradientExplainer,anatomical_region,Chest IMU,36.1162
+pamap2,PAMAP2_Protocol,Deep_Learning_HR,HybridCNNCfC,28ch +HR,GradientExplainer,anatomical_region,Ankle IMU,30.6039
+pamap2,PAMAP2_Protocol,Deep_Learning_HR,HybridCNNCfC,28ch +HR,GradientExplainer,anatomical_region,Hand IMU,25.4663
+pamap2,PAMAP2_Protocol,Deep_Learning_HR,HybridCNNCfC,28ch +HR,GradientExplainer,anatomical_region,Heart Rate,7.8135
+pamap2,PAMAP2_Protocol,Deep_Learning_HR,HybridCNNCfC,28ch +HR,GradientExplainer,sensor_modality,Accelerometer (16g),39.0735
+pamap2,PAMAP2_Protocol,Deep_Learning_HR,HybridCNNCfC,28ch +HR,GradientExplainer,sensor_modality,Magnetometer,27.7377
+pamap2,PAMAP2_Protocol,Deep_Learning_HR,HybridCNNCfC,28ch +HR,GradientExplainer,sensor_modality,Gyroscope,25.3752
+pamap2,PAMAP2_Protocol,Deep_Learning_HR,HybridCNNCfC,28ch +HR,GradientExplainer,sensor_modality,Heart Rate,7.8135
+uci_har,UCI_HAR,Cross_Check,"ExtraTrees (9ch, standard) vs HybridCNNCfC (9ch, standard)","HybridCNNCfC (9ch, standard)",Spearman_Grad_vs_Kernel,consistency,grad_vs_kernel_rho,0.8167
+uci_har,UCI_HAR,Cross_Check,"ExtraTrees (9ch, standard) vs HybridCNNCfC (9ch, standard)","HybridCNNCfC (9ch, standard)",Spearman_Tree_vs_Grad,consistency,tree_vs_grad_rho,0.8833
+mhealth,mHealth,Cross_Check,"ExtraTrees (23ch, standard) vs HybridCNNCfC (23ch, robust)","HybridCNNCfC (23ch, robust)",Spearman_Grad_vs_Kernel,consistency,grad_vs_kernel_rho,0.7233
+mhealth,mHealth,Cross_Check,"ExtraTrees (23ch, standard) vs HybridCNNCfC (23ch, robust)","HybridCNNCfC (23ch, robust)",Spearman_Tree_vs_Grad,consistency,tree_vs_grad_rho,0.6957
+pamap2,PAMAP2_Protocol,Cross_Check,"RandomForest (28ch +HR, standard) vs HybridCNNCfC (27ch IMU, standard)","HybridCNNCfC (27ch IMU, standard)",Spearman_Grad_vs_Kernel,consistency,grad_vs_kernel_rho,0.6868
+pamap2,PAMAP2_Protocol,Cross_Check,"RandomForest (28ch +HR, standard) vs HybridCNNCfC (27ch IMU, standard)","HybridCNNCfC (27ch IMU, standard)",Spearman_Tree_vs_Grad,consistency,tree_vs_grad_rho,0.6996
+pamap2,PAMAP2_Protocol,Cross_Check,"RandomForest (28ch +HR, standard) vs HybridCNNCfC (28ch +HR, standard)","HybridCNNCfC (28ch +HR, standard)",Spearman_Grad_vs_Kernel,consistency,grad_vs_kernel_rho,0.6388
+pamap2,PAMAP2_Protocol,Cross_Check,"RandomForest (28ch +HR, standard) vs HybridCNNCfC (28ch +HR, standard)","HybridCNNCfC (28ch +HR, standard)",Spearman_Tree_vs_Grad,consistency,tree_vs_grad_rho,0.6568

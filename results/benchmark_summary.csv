@@ -1,0 +1,77 @@
+dataset,model,representation,scaler,include_hr,weight_strategy,experiment_group,val_macro_f1,accuracy,balanced_accuracy,macro_f1,weighted_f1,min_class_recall,min_class_name,latency_e2e_p50_ms,latency_e2e_p95_ms,latency_pred_p50_ms,latency_pred_p95_ms,num_params,model_size_kb,train_time_sec,best_epoch
+UCI_HAR,RandomForest,official_561_tabular,standard,False,none,A_main_benchmark,0.808814,0.900577,0.894684,0.896656,0.899646,0.745238,WALKING_DOWNSTAIRS,2.3244,3.7138,2.3195,3.7107,81454,8994.85,2.76,0
+UCI_HAR,RandomForest,extracted_features,standard,False,none,A_main_benchmark,0.829986,0.887343,0.882439,0.883918,0.886451,0.759524,WALKING_DOWNSTAIRS,2.5251,3.6822,2.3201,3.4905,71302,7881.37,1.16,0
+UCI_HAR,ExtraTrees,official_561_tabular,standard,False,none,A_main_benchmark,0.863487,0.91924,0.914318,0.916183,0.918342,0.798371,SITTING,2.3923,3.5649,2.3879,3.5622,250410,27474.42,0.41,0
+UCI_HAR,ExtraTrees,extracted_features,standard,False,none,A_main_benchmark,0.878632,0.908042,0.905206,0.906521,0.907471,0.773931,SITTING,2.5711,3.932,2.3737,3.7511,222268,24393.27,0.22,0
+UCI_HAR,HistGradientBoosting,official_561_tabular,standard,False,none,A_main_benchmark,0.847759,0.899559,0.894518,0.896693,0.898909,0.763747,SITTING,2.9663,4.2993,2.9617,4.297,38618,3410.97,15.24,0
+UCI_HAR,HistGradientBoosting,extracted_features,standard,False,none,A_main_benchmark,0.814213,0.890058,0.885126,0.886462,0.889214,0.769857,SITTING,3.2213,4.3165,2.9801,4.0875,39048,2556.19,5.23,0
+UCI_HAR,LogisticRegression,official_561_tabular,standard,False,none,A_main_benchmark,0.862432,0.926705,0.924416,0.92662,0.926753,0.794297,SITTING,0.0229,0.028,0.021,0.0218,3372,27.21,27.09,0
+UCI_HAR,LogisticRegression,extracted_features,standard,False,none,A_main_benchmark,0.845879,0.901256,0.900442,0.901408,0.901383,0.745418,SITTING,0.1843,0.4645,0.0269,0.053,762,6.82,11.94,0
+UCI_HAR,LinearSVC,official_561_tabular,standard,False,none,A_main_benchmark,0.8664,0.940278,0.939639,0.941355,0.940518,0.802444,SITTING,0.0244,0.0348,0.0225,0.0315,3372,27.08,8.23,0
+UCI_HAR,LinearSVC,extracted_features,standard,False,none,A_main_benchmark,0.852934,0.90397,0.903076,0.903804,0.903929,0.753564,SITTING,0.1697,0.2239,0.025,0.0367,762,6.69,0.38,0
+UCI_HAR,CausalLSTM,raw_timeseries,standard,False,none,A_main_benchmark,0.861602,0.898202,0.899879,0.899429,0.898223,0.780075,STANDING,1.7501,2.8543,1.7427,2.7996,53016,211.62,48.08,3
+UCI_HAR,BiLSTM,raw_timeseries,standard,False,none,A_main_benchmark,0.912533,0.908721,0.912031,0.911559,0.90946,0.774436,STANDING,3.5337,4.7639,3.5188,4.7566,138776,548.78,202.68,13
+UCI_HAR,HybridCNNCfC,raw_timeseries,standard,False,none,A_main_benchmark,0.902355,0.89922,0.900004,0.897526,0.897234,0.706721,SITTING,3.0557,4.2773,3.0363,4.2699,23323,105.65,36.16,5
+UCI_HAR,RandomForest,official_561_tabular,standard,False,effective_number,A_main_benchmark,0.81201,0.901595,0.896525,0.898604,0.901017,0.77619,WALKING_DOWNSTAIRS,2.5876,5.9681,2.5765,5.9614,81496,8999.51,2.66,0
+UCI_HAR,RandomForest,extracted_features,standard,False,effective_number,A_main_benchmark,0.833333,0.887343,0.882618,0.88403,0.886512,0.764286,WALKING_DOWNSTAIRS,2.5691,3.8791,2.36,3.652,71578,7911.62,1.15,0
+UCI_HAR,ExtraTrees,official_561_tabular,standard,False,effective_number,A_main_benchmark,0.86711,0.917543,0.912516,0.914435,0.916565,0.784114,SITTING,2.4724,4.7662,2.4683,4.749,250216,27453.26,0.39,0
+UCI_HAR,ExtraTrees,extracted_features,standard,False,effective_number,A_main_benchmark,0.885812,0.906685,0.90334,0.904695,0.90586,0.761711,SITTING,2.6542,4.4152,2.428,4.1679,223432,24520.65,0.23,0
+UCI_HAR,HistGradientBoosting,official_561_tabular,standard,False,effective_number,A_main_benchmark,0.850035,0.89922,0.894179,0.896493,0.898693,0.769857,SITTING,3.2028,4.4952,3.1974,4.4927,38600,3410.06,15.38,0
+UCI_HAR,HistGradientBoosting,extracted_features,standard,False,effective_number,A_main_benchmark,0.817836,0.88904,0.88378,0.885118,0.888135,0.771429,WALKING_DOWNSTAIRS,3.4584,4.6639,3.2199,4.3942,39310,2570.59,5.39,0
+UCI_HAR,LogisticRegression,official_561_tabular,standard,False,effective_number,A_main_benchmark,0.863534,0.927723,0.925516,0.927732,0.927801,0.794297,SITTING,0.0242,0.0733,0.0222,0.0654,3372,27.29,21.01,0
+UCI_HAR,LogisticRegression,extracted_features,standard,False,effective_number,A_main_benchmark,0.84552,0.902613,0.901739,0.902745,0.902774,0.753564,SITTING,0.1899,0.5386,0.028,0.0936,762,6.9,13.78,0
+UCI_HAR,LinearSVC,official_561_tabular,standard,False,effective_number,A_main_benchmark,0.867018,0.9396,0.938802,0.940605,0.939858,0.802444,SITTING,0.0242,0.0422,0.0224,0.0379,3372,27.16,7.01,0
+UCI_HAR,LinearSVC,extracted_features,standard,False,effective_number,A_main_benchmark,0.852934,0.90397,0.903076,0.903804,0.903929,0.753564,SITTING,0.1705,0.245,0.0249,0.04,762,6.75,0.42,0
+UCI_HAR,CausalLSTM,raw_timeseries,standard,False,effective_number,A_main_benchmark,0.876518,0.895148,0.897961,0.896013,0.894763,0.790224,SITTING,1.7682,2.9163,1.7605,2.9107,53016,211.62,48.16,3
+UCI_HAR,BiLSTM,raw_timeseries,standard,False,effective_number,A_main_benchmark,0.923297,0.905667,0.90631,0.906948,0.905179,0.694501,SITTING,3.5847,5.3489,3.5663,5.3218,138776,548.78,163.19,9
+UCI_HAR,HybridCNNCfC,raw_timeseries,standard,False,effective_number,A_main_benchmark,0.918378,0.923312,0.924764,0.924123,0.922711,0.757637,SITTING,3.0215,4.5694,3.0077,4.5623,23323,105.65,77.74,14
+mHealth,RandomForest,extracted_features,standard,False,none,A_main_benchmark,0.952872,0.999034,0.999113,0.999113,0.999034,0.989362,Walking,2.5587,3.9795,2.3173,3.7389,15722,2551.81,0.95,0
+mHealth,ExtraTrees,extracted_features,standard,False,none,A_main_benchmark,0.994465,0.999034,0.999113,0.999113,0.999034,0.989362,Walking,2.5756,3.7236,2.3376,3.4905,43578,6904.31,0.18,0
+mHealth,HistGradientBoosting,extracted_features,standard,False,none,A_main_benchmark,0.987118,1.0,1.0,1.0,1.0,1.0,Standing still,6.6153,7.9183,6.2906,7.6595,15290,1812.61,6.91,0
+mHealth,LogisticRegression,extracted_features,standard,False,none,A_main_benchmark,0.981313,0.998068,0.998167,0.998196,0.998067,0.988636,Knees bending (crouching),0.2578,0.9399,0.035,0.1585,3876,31.19,6.94,0
+mHealth,LinearSVC,extracted_features,standard,False,none,A_main_benchmark,0.97753,0.998068,0.998106,0.998013,0.998068,0.977273,Knees bending (crouching),0.2115,0.399,0.0267,0.059,3876,31.07,2.59,0
+mHealth,CausalLSTM,raw_timeseries,standard,False,none,A_main_benchmark,0.687832,0.754589,0.761126,0.758101,0.751087,0.341176,Frontal elevation of arms,1.7486,2.7714,1.7399,2.7657,57018,227.24,39.62,8
+mHealth,BiLSTM,raw_timeseries,standard,False,none,A_main_benchmark,0.763481,0.857005,0.865712,0.823593,0.814362,0.0,Sitting and relaxing,3.5655,5.1963,3.5459,5.1892,146746,579.91,316.27,14
+mHealth,HybridCNNCfC,raw_timeseries,standard,False,none,A_main_benchmark,0.703408,0.829952,0.83297,0.794699,0.789046,0.011765,Frontal elevation of arms,3.0584,4.3888,3.0444,4.3837,25713,114.96,34.36,9
+mHealth,RandomForest,extracted_features,standard,False,effective_number,A_main_benchmark,0.947993,0.999034,0.999113,0.999113,0.999034,0.989362,Walking,2.5573,3.7902,2.3092,3.5906,15450,2509.43,0.68,0
+mHealth,ExtraTrees,extracted_features,standard,False,effective_number,A_main_benchmark,0.995375,0.999034,0.999113,0.999113,0.999034,0.989362,Walking,2.5833,3.8081,2.3457,3.5934,43502,6892.56,0.17,0
+mHealth,HistGradientBoosting,extracted_features,standard,False,effective_number,A_main_benchmark,0.988023,1.0,1.0,1.0,1.0,1.0,Standing still,6.9536,31.4874,6.5279,27.2125,15342,1815.59,5.16,0
+mHealth,LogisticRegression,extracted_features,standard,False,effective_number,A_main_benchmark,0.982246,0.997101,0.99728,0.99731,0.997101,0.978723,Jogging,0.2399,0.7673,0.0314,0.147,3876,31.33,7.27,0
+mHealth,LinearSVC,extracted_features,standard,False,effective_number,A_main_benchmark,0.979371,0.998068,0.998106,0.998013,0.998068,0.977273,Knees bending (crouching),0.211,0.3308,0.0266,0.0459,3876,31.21,3.14,0
+mHealth,CausalLSTM,raw_timeseries,standard,False,effective_number,A_main_benchmark,0.761288,0.839614,0.843778,0.831828,0.828017,0.306818,Knees bending (crouching),1.7561,2.8055,1.7475,2.8006,57018,227.24,61.9,15
+mHealth,BiLSTM,raw_timeseries,standard,False,effective_number,A_main_benchmark,0.764592,0.900483,0.905303,0.891698,0.889096,0.363636,Knees bending (crouching),3.586,4.9953,3.5702,4.9874,146746,579.91,91.4,9
+mHealth,HybridCNNCfC,raw_timeseries,standard,False,effective_number,A_main_benchmark,0.760831,0.790338,0.79712,0.766952,0.758387,0.047059,Frontal elevation of arms,3.0475,4.4439,3.0351,4.4383,25713,114.96,29.63,9
+mHealth,ExtraTrees,extracted_features,standard,False,inverse,B_weighting_ablation,0.994465,0.999034,0.999113,0.999113,0.999034,0.989362,Walking,2.594,3.9194,2.3492,3.6458,43336,6866.62,0.18,0
+mHealth,CausalLSTM,raw_timeseries,standard,False,inverse,B_weighting_ablation,0.677174,0.677295,0.695718,0.644027,0.624302,0.0,Sitting and relaxing,1.7599,2.9152,1.7526,2.9105,57018,227.24,69.07,18
+mHealth,HybridCNNCfC,raw_timeseries,standard,False,inverse,B_weighting_ablation,0.79683,0.831884,0.836193,0.806324,0.804708,0.105882,Frontal elevation of arms,3.0381,4.2161,3.0227,4.2089,25713,114.96,47.12,16
+mHealth,ExtraTrees,extracted_features,standard,False,sqrt_inverse,B_weighting_ablation,0.994465,0.999034,0.999113,0.999113,0.999034,0.989362,Walking,2.5659,3.9027,2.3276,3.5883,43244,6852.24,0.2,0
+mHealth,CausalLSTM,raw_timeseries,standard,False,sqrt_inverse,B_weighting_ablation,0.652575,0.750725,0.763271,0.720578,0.72868,0.074468,Sitting and relaxing,1.7602,2.6154,1.7508,2.6106,57018,227.24,38.99,6
+mHealth,HybridCNNCfC,raw_timeseries,standard,False,sqrt_inverse,B_weighting_ablation,0.728662,0.830918,0.832753,0.793099,0.789297,0.0,Frontal elevation of arms,3.0255,4.4398,3.0114,4.434,25713,114.96,41.72,9
+mHealth,ExtraTrees,extracted_features,robust,False,effective_number,C_scaler_ablation,0.990122,0.999034,0.999113,0.999113,0.999034,0.989362,Walking,2.5691,3.8914,2.3281,3.6475,43800,6939.12,0.24,0
+mHealth,HybridCNNCfC,raw_timeseries,robust,False,effective_number,C_scaler_ablation,0.914065,0.87343,0.878972,0.866994,0.865247,0.397727,Knees bending (crouching),3.0644,4.3055,3.0498,4.2995,25713,114.96,67.59,18
+PAMAP2_Protocol,RandomForest,extracted_features,standard,False,none,A_main_benchmark,0.918448,0.919707,0.911304,0.915537,0.91997,0.718615,standing,2.6396,3.7442,2.3199,3.3306,187104,29330.24,5.46,0
+PAMAP2_Protocol,ExtraTrees,extracted_features,standard,False,none,A_main_benchmark,0.913171,0.915267,0.905692,0.914662,0.915424,0.681818,standing,2.6988,3.8282,2.3784,3.4881,488424,76411.49,0.73,0
+PAMAP2_Protocol,HistGradientBoosting,extracted_features,standard,False,none,A_main_benchmark,0.814835,0.900212,0.893459,0.891294,0.896088,0.467532,standing,7.5982,9.8152,7.1055,9.3875,92884,6175.36,33.24,0
+PAMAP2_Protocol,LogisticRegression,extracted_features,standard,False,none,A_main_benchmark,0.699997,0.830149,0.829087,0.809091,0.822492,0.229437,standing,0.3571,1.2421,0.0381,0.1402,4548,36.44,29.53,0
+PAMAP2_Protocol,LinearSVC,extracted_features,standard,False,none,A_main_benchmark,0.664228,0.855047,0.851942,0.835576,0.844982,0.279221,standing,0.3073,0.5081,0.03,0.0583,4548,36.32,16.46,0
+PAMAP2_Protocol,CausalLSTM,raw_timeseries,standard,False,none,A_main_benchmark,0.545984,0.771473,0.75333,0.735996,0.760423,0.207792,standing,2.9452,4.4999,2.9314,4.4927,58050,231.24,162.78,6
+PAMAP2_Protocol,BiLSTM,raw_timeseries,standard,False,none,A_main_benchmark,0.696812,0.812584,0.81205,0.798761,0.793325,0.177489,standing,5.9229,7.3169,5.8968,7.3097,148802,587.91,1154.02,12
+PAMAP2_Protocol,HybridCNNCfC,raw_timeseries,standard,False,none,A_main_benchmark,0.716191,0.78923,0.772194,0.763464,0.780848,0.337662,standing,5.1249,6.467,5.101,6.4558,26353,117.46,287.29,10
+PAMAP2_Protocol,RandomForest,extracted_features,standard,False,effective_number,A_main_benchmark,0.873107,0.916618,0.907646,0.912781,0.916471,0.67316,standing,2.8859,4.089,2.5353,3.7183,187184,29342.87,10.6,0
+PAMAP2_Protocol,ExtraTrees,extracted_features,standard,False,effective_number,A_main_benchmark,0.913033,0.914495,0.905033,0.913362,0.914979,0.690476,standing,2.953,4.1112,2.5999,3.7581,484018,75723.18,1.5,0
+PAMAP2_Protocol,HistGradientBoosting,extracted_features,standard,False,effective_number,A_main_benchmark,0.79429,0.894229,0.888673,0.884294,0.8899,0.448052,standing,7.708,8.7222,7.1955,8.2385,92508,6154.94,74.72,0
+PAMAP2_Protocol,LogisticRegression,extracted_features,standard,False,effective_number,A_main_benchmark,0.721568,0.831886,0.831163,0.80953,0.824406,0.227273,standing,0.3409,1.1147,0.0351,0.1342,4548,36.58,30.94,0
+PAMAP2_Protocol,LinearSVC,extracted_features,standard,False,effective_number,A_main_benchmark,0.663943,0.855433,0.85209,0.835469,0.845414,0.279221,standing,0.3266,0.5147,0.0323,0.0569,4548,36.46,21.97,0
+PAMAP2_Protocol,CausalLSTM,raw_timeseries,standard,False,effective_number,A_main_benchmark,0.650216,0.806215,0.76584,0.757001,0.795604,0.285714,rope jumping,2.7595,5.9421,2.7361,5.9064,58050,231.24,633.7,11
+PAMAP2_Protocol,BiLSTM,raw_timeseries,standard,False,effective_number,A_main_benchmark,0.721013,0.800039,0.802887,0.784248,0.778034,0.151515,standing,5.4683,6.5945,5.4427,6.5825,148802,587.91,1022.51,12
+PAMAP2_Protocol,HybridCNNCfC,raw_timeseries,standard,False,effective_number,A_main_benchmark,0.722454,0.808338,0.803206,0.794678,0.7986,0.34632,standing,5.2692,6.4747,5.2495,6.4652,26353,117.46,748.93,19
+PAMAP2_Protocol,RandomForest,extracted_features,standard,False,inverse,B_weighting_ablation,0.864169,0.911021,0.903141,0.908273,0.911133,0.67316,standing,3.0155,4.4558,2.6413,4.1136,187708,29424.74,17.55,0
+PAMAP2_Protocol,CausalLSTM,raw_timeseries,standard,False,inverse,B_weighting_ablation,0.548479,0.714341,0.7051,0.683834,0.697442,0.220339,running,2.9659,4.0345,2.9515,4.0277,58050,231.24,286.13,5
+PAMAP2_Protocol,HybridCNNCfC,raw_timeseries,standard,False,inverse,B_weighting_ablation,0.612828,0.797336,0.790773,0.781959,0.790184,0.348485,standing,5.2619,6.5391,5.2414,6.4905,26353,117.46,333.88,8
+PAMAP2_Protocol,RandomForest,extracted_features,standard,False,sqrt_inverse,B_weighting_ablation,0.900818,0.912565,0.90392,0.907209,0.91228,0.65368,standing,2.9559,4.2766,2.5902,3.9096,186324,29208.49,20.19,0
+PAMAP2_Protocol,CausalLSTM,raw_timeseries,standard,False,sqrt_inverse,B_weighting_ablation,0.60402,0.788844,0.727605,0.706487,0.775576,0.0,rope jumping,2.9814,4.3312,2.9659,4.3241,58050,231.24,413.49,10
+PAMAP2_Protocol,HybridCNNCfC,raw_timeseries,standard,False,sqrt_inverse,B_weighting_ablation,0.742837,0.823972,0.819897,0.815011,0.815602,0.396104,standing,4.8265,5.9218,4.8023,5.9148,26353,117.46,577.45,13
+PAMAP2_Protocol,RandomForest,extracted_features,robust,False,effective_number,C_scaler_ablation,0.892414,0.915074,0.906454,0.910962,0.914629,0.649351,standing,2.9812,4.3994,2.6072,4.0352,186448,29227.87,19.52,0
+PAMAP2_Protocol,HybridCNNCfC,raw_timeseries,robust,False,effective_number,C_scaler_ablation,0.648694,0.697742,0.676489,0.665148,0.670479,0.053232,Nordic walking,5.4389,6.9589,5.4207,6.9498,26353,117.46,207.45,2
+PAMAP2_Protocol,RandomForest,extracted_features,standard,True,effective_number,C_hr_ablation,0.924877,0.924532,0.915769,0.921283,0.924835,0.74026,standing,2.8559,4.1384,2.5106,3.7853,181882,28514.43,22.7,0
+PAMAP2_Protocol,HybridCNNCfC,raw_timeseries,standard,True,effective_number,C_hr_ablation,0.709576,0.852152,0.842011,0.831948,0.839258,0.274892,standing,5.1715,6.398,5.1517,6.3902,26513,118.09,598.68,16

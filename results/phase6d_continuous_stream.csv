@@ -1,0 +1,13 @@
+model,policy,val_tau,n_pure_active,n_non_active_null_trans,active_macro_f1,null_transition_fa_rate,pure_null_fa_rate,high_risk_fa_on_null,mean_event_lag_sec
+HybridCNNCfC,raw,0.9,1033,2613,0.867799,1.0,1.0,0.136625,0.7791
+HybridCNNCfC,conf_gate,0.9,1033,2613,0.8651,0.870647,0.868833,0.110984,0.7791
+HybridCNNCfC,hysteresis_k3_conf,0.9,1033,2613,0.874624,0.846537,0.843774,0.098354,0.5236
+HybridCNNCfC,hysteresis_k5_conf,0.9,1033,2613,0.883079,0.818217,0.814409,0.098737,0.5818
+TinyHAR,raw,0.8,1033,2613,0.976106,1.0,1.0,0.11902,0.0
+TinyHAR,conf_gate,0.8,1033,2613,0.642787,0.315729,0.310493,0.011481,1.5812
+TinyHAR,hysteresis_k3_conf,0.8,1033,2613,0.643661,0.290853,0.285043,0.009568,2.08
+TinyHAR,hysteresis_k5_conf,0.8,1033,2613,0.654516,0.263299,0.257244,0.007271,2.16
+ExtraTrees,raw,0.75,1033,2613,0.999113,1.0,1.0,0.086108,0.0
+ExtraTrees,conf_gate,0.75,1033,2613,0.93001,0.396479,0.386061,0.042097,1.1687
+ExtraTrees,hysteresis_k3_conf,0.75,1033,2613,0.932033,0.376961,0.366092,0.040949,1.0574
+ExtraTrees,hysteresis_k5_conf,0.75,1033,2613,0.925865,0.358209,0.347298,0.041332,2.9496

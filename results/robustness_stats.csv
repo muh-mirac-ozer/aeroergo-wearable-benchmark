@@ -1,0 +1,24 @@
+section,experiment,dataset,comparison,n_runs,macro_f1_mean,macro_f1_std,bal_acc_mean,bal_acc_std,min_recall_mean,min_recall_std,test_name,statistic,p_value,notes
+Summary_Mean_Std,mHealth_5Fold_GroupKFold,mHealth,ExtraTrees,5,0.9633,0.0345,0.9643,0.0341,0.7292,0.2376,mean_std,,,Macro-F1=0.9633±0.0345
+Summary_Mean_Std,mHealth_5Fold_GroupKFold,mHealth,LinearSVC,5,0.9622,0.0253,0.9638,0.0242,0.7252,0.1936,mean_std,,,Macro-F1=0.9622±0.0253
+Summary_Mean_Std,mHealth_5Fold_GroupKFold,mHealth,CausalLSTM,5,0.676,0.1397,0.7065,0.1161,0.1018,0.1442,mean_std,,,Macro-F1=0.6760±0.1397
+Summary_Mean_Std,mHealth_5Fold_GroupKFold,mHealth,HybridCNNCfC,5,0.8527,0.0275,0.8648,0.021,0.4668,0.0424,mean_std,,,Macro-F1=0.8527±0.0275
+Summary_Mean_Std,MultiSeed_Stability,UCI_HAR,ExtraTrees (extracted),3,0.9064,0.0018,0.9051,0.0018,0.7671,0.0077,mean_std,,,Macro-F1=0.9064±0.0018
+Summary_Mean_Std,MultiSeed_Stability,UCI_HAR,BiLSTM,3,0.9066,0.0104,0.9067,0.0101,0.7278,0.0855,mean_std,,,Macro-F1=0.9066±0.0104
+Summary_Mean_Std,MultiSeed_Stability,UCI_HAR,HybridCNNCfC,3,0.9123,0.0104,0.9131,0.0102,0.7678,0.025,mean_std,,,Macro-F1=0.9123±0.0104
+Summary_Mean_Std,MultiSeed_Stability,PAMAP2_Protocol,"HybridCNNCfC (27ch, sqrt_inv)",3,0.7422,0.0743,0.757,0.072,0.238,0.1823,mean_std,,,Macro-F1=0.7422±0.0743
+Summary_Mean_Std,MultiSeed_Stability,PAMAP2_Protocol,RandomForest (28ch +HR),3,0.9227,0.0012,0.9171,0.0011,0.7569,0.0147,mean_std,,,Macro-F1=0.9227±0.0012
+Summary_Mean_Std,MultiSeed_Stability,PAMAP2_Protocol,HybridCNNCfC (28ch +HR),3,0.7978,0.0358,0.8141,0.0271,0.2771,0.0747,mean_std,,,Macro-F1=0.7978±0.0358
+Hypothesis_Test,mHealth_5Fold_GroupKFold,mHealth,ExtraTrees vs LinearSVC vs HybridCNNCfC vs CausalLSTM,5,,,,,,,Friedman_Chi2,14.04,0.0028512084304522555,Non-parametric omnibus across 5 subject folds
+Hypothesis_Test,mHealth_5Fold_GroupKFold,mHealth,ExtraTrees vs HybridCNNCfC,5,0.1106,,,,,,Wilcoxon_SignedRank,0.0,0.0625,delta_mean=+0.1106 (n=5 folds)
+Hypothesis_Test,mHealth_5Fold_GroupKFold,mHealth,HybridCNNCfC vs CausalLSTM,5,0.1767,,,,,,Wilcoxon_SignedRank,0.0,0.0625,delta_mean=+0.1767 (n=5 folds)
+Hypothesis_Test,mHealth_5Fold_GroupKFold,mHealth,ExtraTrees vs LinearSVC,5,0.0011,,,,,,Wilcoxon_SignedRank,5.0,0.625,delta_mean=+0.0011 (n=5 folds)
+Hypothesis_Test,mHealth_5Fold_OOF,mHealth,ExtraTrees vs HybridCNNCfC,5223,,,,,,,McNemar_Exact,393.6356,6.918350450205333e-98,"discordant (A_wrong_B_right=93, A_right_B_wrong=626)"
+Hypothesis_Test,mHealth_5Fold_OOF,mHealth,ExtraTrees vs LinearSVC,5223,,,,,,,McNemar_Exact,0.004,1.0,"discordant (A_wrong_B_right=125, A_right_B_wrong=125)"
+Hypothesis_Test,mHealth_5Fold_OOF,mHealth,HybridCNNCfC vs CausalLSTM,5223,,,,,,,McNemar_Exact,511.9325,2.6131755720436703e-121,"discordant (A_wrong_B_right=279, A_right_B_wrong=1129)"
+Hypothesis_Test,UCI_HAR_Test_Seed42,UCI_HAR,HybridCNNCfC vs BiLSTM,2947,,,,,,,McNemar_Exact,11.0212,0.0008629690272218247,"discordant (A_wrong_B_right=92, A_right_B_wrong=144)"
+Hypothesis_Test,UCI_HAR_Test_Seed42,UCI_HAR,HybridCNNCfC vs ExtraTrees,2947,,,,,,,McNemar_Exact,9.5602,0.0019271497975662994,"discordant (A_wrong_B_right=96, A_right_B_wrong=145)"
+Hypothesis_Test,UCI_HAR_Test_Seed42,UCI_HAR,LinearSVC_561 vs HybridCNNCfC,2947,,,,,,,McNemar_Exact,8.2425,0.0040081643017764144,"discordant (A_wrong_B_right=110, A_right_B_wrong=158)"
+Hypothesis_Test,PAMAP2_Test_Seed42,PAMAP2_Protocol,RandomForest_28HR vs HybridCNNCfC_28HR,5181,,,,,,,McNemar_Exact,239.1043,3.187698641684192e-58,"discordant (A_wrong_B_right=105, A_right_B_wrong=480)"
+Hypothesis_Test,PAMAP2_Test_Seed42,PAMAP2_Protocol,HybridCNNCfC_28HR vs HybridCNNCfC_27,5181,,,,,,,McNemar_Exact,36.3754,1.338656016542591e-09,"discordant (A_wrong_B_right=216, A_right_B_wrong=362)"
+Hypothesis_Test,PAMAP2_Test_Seed42,PAMAP2_Protocol,RandomForest_28HR vs HybridCNNCfC_27,5181,,,,,,,McNemar_Exact,390.1876,1.910094947513973e-97,"discordant (A_wrong_B_right=86, A_right_B_wrong=607)"

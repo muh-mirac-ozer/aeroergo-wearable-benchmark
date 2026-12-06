@@ -1,0 +1,29 @@
+# Local submission packages, templates, and compiled documents
+IOP_Submission/
+submission/
+*.pdf
+*.docx
+IOPP-WordTemplate-SingleCol-DoubleAnon.*
+
+# Raw public corpora, legacy scripts, model binaries, and cached predictions
+data/raw/
+legacy/
+models/
+results/predictions/
+results/*.md
+results/references_iop_ordered_1_92.txt
+
+# Python caches, virtual environments, logs, and OS metadata
+.cache/
+__pycache__/
+*.py[cod]
+*$py.class
+*.h5
+*.log
+*.dat
+.DS_Store
+**/.DS_Store
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/

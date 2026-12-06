@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, cockpit, or calibration pipeline, please cite the accompanying manuscript."
+title: "Subject-Disjoint Evaluation, Perturbation Characterization, and Calibrated Risk Mapping for Wearable Inertial and Physiological Activity Measurement"
+version: "1.0.0"
+date-released: "2026-12-06"
+license: "MIT"
+repository-code: "https://github.com/muh-mirac-ozer/aeroergo-wearable-benchmark"
+authors:
+  - family-names: "Özer"
+    given-names: "Muhammed Miraç"
+    orcid: "https://orcid.org/0000-0002-8899-3953"
+    affiliation: "Department of Aircraft Maintenance and Repair, Faculty of Applied Sciences, Istanbul Aydin University, Istanbul, Türkiye"
+    email: "mmiracozer@aydin.edu.tr"
+keywords:
+  - wearable inertial measurement units
+  - subject-disjoint validation
+  - sensor perturbation robustness
+  - Shapley modality attribution
+  - probability calibration
+  - ergonomic risk assessment
+  - REBA
