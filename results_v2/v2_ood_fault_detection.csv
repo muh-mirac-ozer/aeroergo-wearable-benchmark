@@ -1,0 +1,88 @@
+dataset_key,dataset,fault_scenario,detector,auroc,auprc,clean_mean_score,fault_mean_score
+uci_har,UCI HAR,Gaussian Noise (sigma=0.50),Reliability Gate (1 - alpha),0.95189,0.938305,0.380791,0.75755
+uci_har,UCI HAR,Gaussian Noise (sigma=0.50),Predictive Entropy,0.547032,0.535094,0.098285,0.122527
+uci_har,UCI HAR,Gaussian Noise (sigma=0.50),PhysGuard Combined Score,0.985279,0.981142,3.178675,6.00483
+uci_har,UCI HAR,Gaussian Noise (sigma=1.00),Reliability Gate (1 - alpha),0.993982,0.993081,0.380791,0.940094
+uci_har,UCI HAR,Gaussian Noise (sigma=1.00),Predictive Entropy,0.668249,0.614751,0.098285,0.159914
+uci_har,UCI HAR,Gaussian Noise (sigma=1.00),PhysGuard Combined Score,0.999447,0.999216,2.234787,5.452912
+uci_har,UCI HAR,1-IMU Failure (Body Acc),Reliability Gate (1 - alpha),1.0,1.0,0.380791,1.195317
+uci_har,UCI HAR,1-IMU Failure (Body Acc),Predictive Entropy,0.581372,0.54483,0.098285,0.115381
+uci_har,UCI HAR,1-IMU Failure (Body Acc),PhysGuard Combined Score,1.0,1.0,1.158745,4.435623
+mhealth,mHealth,Gaussian Noise (sigma=0.50),Reliability Gate (1 - alpha),0.909358,0.851721,0.487515,0.681659
+mhealth,mHealth,Gaussian Noise (sigma=0.50),Predictive Entropy,0.491458,0.529667,0.050908,0.066995
+mhealth,mHealth,Gaussian Noise (sigma=0.50),PhysGuard Combined Score,0.999978,0.999978,4.267172,7.104474
+mhealth,mHealth,Gaussian Noise (sigma=1.00),Reliability Gate (1 - alpha),0.999648,0.99964,0.487515,0.823623
+mhealth,mHealth,Gaussian Noise (sigma=1.00),Predictive Entropy,0.575103,0.616352,0.050908,0.103989
+mhealth,mHealth,Gaussian Noise (sigma=1.00),PhysGuard Combined Score,1.0,1.0,2.584625,5.77802
+mhealth,mHealth,Ferromagnetic Bias (DeltaB=30),Reliability Gate (1 - alpha),0.53232,0.532752,0.487515,0.498938
+mhealth,mHealth,Ferromagnetic Bias (DeltaB=30),Predictive Entropy,0.500392,0.501388,0.050908,0.050865
+mhealth,mHealth,Ferromagnetic Bias (DeltaB=30),PhysGuard Combined Score,0.946105,0.94453,4.013773,5.986581
+mhealth,mHealth,Ferromagnetic Bias (DeltaB=120),Reliability Gate (1 - alpha),0.684191,0.681986,0.487515,0.58578
+mhealth,mHealth,Ferromagnetic Bias (DeltaB=120),Predictive Entropy,0.501312,0.500171,0.050908,0.049902
+mhealth,mHealth,Ferromagnetic Bias (DeltaB=120),PhysGuard Combined Score,0.999709,0.999665,2.95777,5.398612
+mhealth,mHealth,1-IMU Failure (Left Ankle IMU),Reliability Gate (1 - alpha),1.0,1.0,0.487515,0.984356
+mhealth,mHealth,1-IMU Failure (Left Ankle IMU),Predictive Entropy,0.676555,0.72428,0.050908,0.207299
+mhealth,mHealth,1-IMU Failure (Left Ankle IMU),PhysGuard Combined Score,1.0,1.0,1.8575,5.232346
+pamap2,PAMAP2,Gaussian Noise (sigma=0.50),Reliability Gate (1 - alpha),0.986171,0.981304,0.433416,0.708996
+pamap2,PAMAP2,Gaussian Noise (sigma=0.50),Predictive Entropy,0.538759,0.527683,0.214098,0.247613
+pamap2,PAMAP2,Gaussian Noise (sigma=0.50),PhysGuard Combined Score,0.998593,0.997263,3.486127,6.52326
+pamap2,PAMAP2,Gaussian Noise (sigma=1.00),Reliability Gate (1 - alpha),0.999283,0.99888,0.433416,0.797181
+pamap2,PAMAP2,Gaussian Noise (sigma=1.00),Predictive Entropy,0.590084,0.571101,0.214098,0.306902
+pamap2,PAMAP2,Gaussian Noise (sigma=1.00),PhysGuard Combined Score,1.0,1.0,2.338231,5.568912
+pamap2,PAMAP2,Ferromagnetic Bias (DeltaB=30),Reliability Gate (1 - alpha),0.669373,0.591314,0.433416,0.484731
+pamap2,PAMAP2,Ferromagnetic Bias (DeltaB=30),Predictive Entropy,0.501903,0.501665,0.214098,0.215962
+pamap2,PAMAP2,Ferromagnetic Bias (DeltaB=30),PhysGuard Combined Score,0.727981,0.641041,6.947832,7.915539
+pamap2,PAMAP2,Ferromagnetic Bias (DeltaB=120),Reliability Gate (1 - alpha),0.965518,0.944565,0.433416,0.655555
+pamap2,PAMAP2,Ferromagnetic Bias (DeltaB=120),Predictive Entropy,0.506336,0.503551,0.214098,0.218179
+pamap2,PAMAP2,Ferromagnetic Bias (DeltaB=120),PhysGuard Combined Score,0.994791,0.989993,3.968314,6.887873
+pamap2,PAMAP2,1-IMU Failure (Hand IMU),Reliability Gate (1 - alpha),1.0,1.0,0.433416,0.994883
+pamap2,PAMAP2,1-IMU Failure (Hand IMU),Predictive Entropy,0.668319,0.597086,0.214098,0.330403
+pamap2,PAMAP2,1-IMU Failure (Hand IMU),PhysGuard Combined Score,1.0,1.0,2.129643,5.431878
+uci_hapt,UCI HAPT,Gaussian Noise (sigma=0.50),Reliability Gate (1 - alpha),0.976788,0.973406,0.38067,0.888848
+uci_hapt,UCI HAPT,Gaussian Noise (sigma=0.50),Predictive Entropy,0.7263,0.708006,0.261555,0.554787
+uci_hapt,UCI HAPT,Gaussian Noise (sigma=0.50),PhysGuard Combined Score,0.968513,0.952087,4.637369,7.346385
+uci_hapt,UCI HAPT,Gaussian Noise (sigma=1.00),Reliability Gate (1 - alpha),0.999986,0.999985,0.38067,1.181882
+uci_hapt,UCI HAPT,Gaussian Noise (sigma=1.00),Predictive Entropy,0.877088,0.867667,0.261555,0.91656
+uci_hapt,UCI HAPT,Gaussian Noise (sigma=1.00),PhysGuard Combined Score,0.999999,0.999999,2.299584,5.757841
+uci_hapt,UCI HAPT,1-IMU Failure (Waist Acc),Reliability Gate (1 - alpha),1.0,1.0,0.38067,1.13795
+uci_hapt,UCI HAPT,1-IMU Failure (Waist Acc),Predictive Entropy,0.835495,0.807547,0.261555,0.749876
+uci_hapt,UCI HAPT,1-IMU Failure (Waist Acc),PhysGuard Combined Score,1.0,1.0,1.272889,4.791404
+lara,LARa,Gaussian Noise (sigma=0.50),Reliability Gate (1 - alpha),0.99064,0.965113,0.470917,0.570677
+lara,LARa,Gaussian Noise (sigma=0.50),Predictive Entropy,0.508289,0.524638,0.621092,0.632653
+lara,LARa,Gaussian Noise (sigma=0.50),PhysGuard Combined Score,0.991466,0.970232,7.758478,10.849363
+lara,LARa,Gaussian Noise (sigma=1.00),Reliability Gate (1 - alpha),0.996876,0.986734,0.470917,0.620485
+lara,LARa,Gaussian Noise (sigma=1.00),Predictive Entropy,0.665766,0.652982,0.621092,0.792328
+lara,LARa,Gaussian Noise (sigma=1.00),PhysGuard Combined Score,0.998967,0.997953,5.219607,8.594028
+lara,LARa,Ferromagnetic Bias (DeltaB=30),Reliability Gate (1 - alpha),0.499084,0.499739,0.470917,0.470885
+lara,LARa,Ferromagnetic Bias (DeltaB=30),Predictive Entropy,0.499995,0.500539,0.621092,0.621087
+lara,LARa,Ferromagnetic Bias (DeltaB=30),PhysGuard Combined Score,0.499813,0.500283,16.729042,16.728281
+lara,LARa,Ferromagnetic Bias (DeltaB=120),Reliability Gate (1 - alpha),0.497991,0.499204,0.470917,0.470849
+lara,LARa,Ferromagnetic Bias (DeltaB=120),Predictive Entropy,0.499971,0.500376,0.621092,0.621075
+lara,LARa,Ferromagnetic Bias (DeltaB=120),PhysGuard Combined Score,0.501615,0.500631,16.740503,16.744484
+lara,LARa,1-IMU Failure (Left Wrist IMU),Reliability Gate (1 - alpha),1.0,1.0,0.470917,1.04703
+lara,LARa,1-IMU Failure (Left Wrist IMU),Predictive Entropy,0.55394,0.530877,0.621092,0.67092
+lara,LARa,1-IMU Failure (Left Wrist IMU),PhysGuard Combined Score,1.0,1.0,1.967486,5.303434
+skoda,Skoda,Gaussian Noise (sigma=0.50),Reliability Gate (1 - alpha),0.999994,0.999994,0.307912,0.728645
+skoda,Skoda,Gaussian Noise (sigma=0.50),Predictive Entropy,0.540175,0.538077,0.164018,0.188679
+skoda,Skoda,Gaussian Noise (sigma=0.50),PhysGuard Combined Score,0.999996,0.999996,2.420615,5.64014
+skoda,Skoda,Gaussian Noise (sigma=1.00),Reliability Gate (1 - alpha),1.0,1.0,0.307912,0.944391
+skoda,Skoda,Gaussian Noise (sigma=1.00),Predictive Entropy,0.689702,0.680774,0.164018,0.32568
+skoda,Skoda,Gaussian Noise (sigma=1.00),PhysGuard Combined Score,1.0,1.0,1.40109,4.802088
+skoda,Skoda,1-IMU Failure (Arm Node Group 0 (Nodes 0-4)),Reliability Gate (1 - alpha),1.0,1.0,0.307912,1.135126
+skoda,Skoda,1-IMU Failure (Arm Node Group 0 (Nodes 0-4)),Predictive Entropy,0.610239,0.59506,0.164018,0.246778
+skoda,Skoda,1-IMU Failure (Arm Node Group 0 (Nodes 0-4)),PhysGuard Combined Score,1.0,1.0,0.933355,4.301436
+opportunity,Opportunity,Gaussian Noise (sigma=0.50),Reliability Gate (1 - alpha),0.973603,0.91741,0.497058,0.608282
+opportunity,Opportunity,Gaussian Noise (sigma=0.50),Predictive Entropy,0.580053,0.561233,0.926286,1.048411
+opportunity,Opportunity,Gaussian Noise (sigma=0.50),PhysGuard Combined Score,0.994492,0.978497,7.256042,10.3708
+opportunity,Opportunity,Gaussian Noise (sigma=1.00),Reliability Gate (1 - alpha),0.990554,0.965516,0.497058,0.649677
+opportunity,Opportunity,Gaussian Noise (sigma=1.00),Predictive Entropy,0.634095,0.613178,0.926286,1.129601
+opportunity,Opportunity,Gaussian Noise (sigma=1.00),PhysGuard Combined Score,0.999476,0.99932,5.251639,8.550896
+opportunity,Opportunity,Ferromagnetic Bias (DeltaB=30),Reliability Gate (1 - alpha),0.500503,0.500598,0.497058,0.497156
+opportunity,Opportunity,Ferromagnetic Bias (DeltaB=30),Predictive Entropy,0.500071,0.500392,0.926286,0.926297
+opportunity,Opportunity,Ferromagnetic Bias (DeltaB=30),PhysGuard Combined Score,0.501037,0.50066,12.857054,12.86085
+opportunity,Opportunity,Ferromagnetic Bias (DeltaB=120),Reliability Gate (1 - alpha),0.499885,0.501135,0.497058,0.497324
+opportunity,Opportunity,Ferromagnetic Bias (DeltaB=120),Predictive Entropy,0.50003,0.500371,0.926286,0.926402
+opportunity,Opportunity,Ferromagnetic Bias (DeltaB=120),PhysGuard Combined Score,0.504607,0.502381,12.824645,12.843043
+opportunity,Opportunity,1-IMU Failure (BACK IMU),Reliability Gate (1 - alpha),1.0,1.0,0.497058,1.052649
+opportunity,Opportunity,1-IMU Failure (BACK IMU),Predictive Entropy,0.529061,0.529518,0.926286,0.975463
+opportunity,Opportunity,1-IMU Failure (BACK IMU),PhysGuard Combined Score,1.0,1.0,2.127745,5.437328

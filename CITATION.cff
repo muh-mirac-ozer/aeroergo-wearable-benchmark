@@ -1,8 +1,8 @@
 cff-version: 1.2.0
-message: "If you use this benchmark, cockpit, or calibration pipeline, please cite the accompanying manuscript."
-title: "Subject-Disjoint Evaluation, Perturbation Characterization, and Calibrated Risk Mapping for Wearable Inertial and Physiological Activity Measurement"
-version: "1.0.0"
-date-released: "2026-12-06"
+message: "If you use PhysGuard-CfC, the 7-corpus industrial benchmark, or the Conformal Risk Control pipeline, please cite the accompanying manuscript."
+title: "PhysGuard-CfC: Physics-Informed Reliability-Gated Continuous-Time Sensing and Conformal Risk Control for Fault-Resilient Wearable Ergonomics"
+version: "2.0.0"
+date-released: "2026-12-20"
 license: "MIT"
 repository-code: "https://github.com/muh-mirac-ozer/aeroergo-wearable-benchmark"
 authors:
@@ -13,9 +13,10 @@ authors:
     email: "mmiracozer@aydin.edu.tr"
 keywords:
   - wearable inertial measurement units
-  - subject-disjoint validation
-  - sensor perturbation robustness
-  - Shapley modality attribution
-  - probability calibration
-  - ergonomic risk assessment
+  - continuous-time neural networks
+  - fault-resilient sensor fusion
+  - out-of-distribution fault detection
+  - conformal risk control
+  - INT8 microcontroller deployment
+  - occupational ergonomics
   - REBA

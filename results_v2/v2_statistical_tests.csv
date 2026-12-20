@@ -1,0 +1,113 @@
+test_type,dataset,comparison,n_samples_or_folds,stat_val,p_value,significant_005
+Exact_McNemar_Clean,Skoda,PhysGuard-CfC vs ExtraTrees,1756,n10=27/n01=86,2.3406132935816833e-08,True
+Exact_McNemar_Clean,Skoda,PhysGuard-CfC vs RandomForest,1756,n10=45/n01=82,0.0013073851234999,True
+Exact_McNemar_Clean,Skoda,PhysGuard-CfC vs LinearSVC,1756,n10=64/n01=81,0.1837462413116664,False
+Exact_McNemar_Clean,Skoda,PhysGuard-CfC vs DeepConvLSTM,1756,n10=70/n01=53,0.1488162462383851,False
+Exact_McNemar_Clean,Skoda,PhysGuard-CfC vs BiLSTM,1756,n10=31/n01=92,3.3173529174399884e-08,True
+Exact_McNemar_Clean,Skoda,PhysGuard-CfC vs TinyHAR,1756,n10=28/n01=81,3.778053497089468e-07,True
+Exact_McNemar_Clean,Skoda,PhysGuard-CfC vs HybridCNNCfC,1756,n10=143/n01=75,4.807536069149132e-06,True
+Exact_McNemar_Clean,Skoda,PhysGuard-CfC vs AttendAndDiscriminate,1756,n10=37/n01=63,0.0120329757253634,True
+Exact_McNemar_Clean,Skoda,PhysGuard-CfC vs ModernTCNLite,1756,n10=43/n01=78,0.0018730949300322,True
+Exact_McNemar_Clean,Skoda,PhysGuard-CfC vs HARTLite,1756,n10=90/n01=63,0.035211020179809,True
+Exact_McNemar_Clean,Skoda,PhysGuard-CfC vs ResNet1DSE,1756,n10=70/n01=70,1.0,False
+Exact_McNemar_Clean,mHealth,PhysGuard-CfC vs ExtraTrees,1035,n10=0/n01=1,1.0,False
+Exact_McNemar_Clean,mHealth,PhysGuard-CfC vs RandomForest,1035,n10=0/n01=1,1.0,False
+Exact_McNemar_Clean,mHealth,PhysGuard-CfC vs LinearSVC,1035,n10=2/n01=2,1.0,False
+Exact_McNemar_Clean,mHealth,PhysGuard-CfC vs DeepConvLSTM,1035,n10=38/n01=0,7.275957614183426e-12,True
+Exact_McNemar_Clean,mHealth,PhysGuard-CfC vs BiLSTM,1035,n10=103/n01=2,2.744249874037595e-28,True
+Exact_McNemar_Clean,mHealth,PhysGuard-CfC vs TinyHAR,1035,n10=4/n01=2,0.6875,False
+Exact_McNemar_Clean,mHealth,PhysGuard-CfC vs HybridCNNCfC,1035,n10=354/n01=0,5.450188595210433e-107,True
+Exact_McNemar_Clean,mHealth,PhysGuard-CfC vs AttendAndDiscriminate,1035,n10=131/n01=0,7.346839692639297e-40,True
+Exact_McNemar_Clean,mHealth,PhysGuard-CfC vs ModernTCNLite,1035,n10=37/n01=0,1.4551915228366852e-11,True
+Exact_McNemar_Clean,mHealth,PhysGuard-CfC vs HARTLite,1035,n10=136/n01=1,1.5841623087253484e-39,True
+Exact_McNemar_Clean,mHealth,PhysGuard-CfC vs ResNet1DSE,1035,n10=43/n01=2,5.888978193979709e-11,True
+Exact_McNemar_Clean,LARa,PhysGuard-CfC vs ExtraTrees,2624,n10=220/n01=421,1.6534153848687972e-15,True
+Exact_McNemar_Clean,LARa,PhysGuard-CfC vs RandomForest,2624,n10=201/n01=417,2.359515688924021e-18,True
+Exact_McNemar_Clean,LARa,PhysGuard-CfC vs LinearSVC,2624,n10=321/n01=330,0.753894408580776,False
+Exact_McNemar_Clean,LARa,PhysGuard-CfC vs DeepConvLSTM,2624,n10=505/n01=264,2.626980457576737e-18,True
+Exact_McNemar_Clean,LARa,PhysGuard-CfC vs BiLSTM,2624,n10=467/n01=296,6.424129535798245e-10,True
+Exact_McNemar_Clean,LARa,PhysGuard-CfC vs TinyHAR,2624,n10=181/n01=318,9.017943406980747e-10,True
+Exact_McNemar_Clean,LARa,PhysGuard-CfC vs HybridCNNCfC,2624,n10=432/n01=289,1.1262683017298881e-07,True
+Exact_McNemar_Clean,LARa,PhysGuard-CfC vs AttendAndDiscriminate,2624,n10=340/n01=334,0.8472958791854343,False
+Exact_McNemar_Clean,LARa,PhysGuard-CfC vs ModernTCNLite,2624,n10=386/n01=318,0.0115117020253459,True
+Exact_McNemar_Clean,LARa,PhysGuard-CfC vs HARTLite,2624,n10=278/n01=358,0.0017115767260246,True
+Exact_McNemar_Clean,LARa,PhysGuard-CfC vs ResNet1DSE,2624,n10=384/n01=315,0.0100610618159796,True
+Exact_McNemar_Clean,Opportunity,PhysGuard-CfC vs ExtraTrees,2467,n10=161/n01=490,1.611968951539142e-39,True
+Exact_McNemar_Clean,Opportunity,PhysGuard-CfC vs RandomForest,2467,n10=176/n01=458,6.970374003608049e-30,True
+Exact_McNemar_Clean,Opportunity,PhysGuard-CfC vs LinearSVC,2467,n10=330/n01=370,0.1404096624755516,False
+Exact_McNemar_Clean,Opportunity,PhysGuard-CfC vs DeepConvLSTM,2467,n10=288/n01=400,2.2293824905593945e-05,True
+Exact_McNemar_Clean,Opportunity,PhysGuard-CfC vs BiLSTM,2467,n10=290/n01=332,0.1001090017922225,False
+Exact_McNemar_Clean,Opportunity,PhysGuard-CfC vs TinyHAR,2467,n10=183/n01=439,3.1952316822987437e-25,True
+Exact_McNemar_Clean,Opportunity,PhysGuard-CfC vs HybridCNNCfC,2467,n10=408/n01=297,3.3127880319637156e-05,True
+Exact_McNemar_Clean,Opportunity,PhysGuard-CfC vs AttendAndDiscriminate,2467,n10=389/n01=309,0.002762117086394,True
+Exact_McNemar_Clean,Opportunity,PhysGuard-CfC vs ModernTCNLite,2467,n10=381/n01=403,0.4532757990909828,False
+Exact_McNemar_Clean,Opportunity,PhysGuard-CfC vs HARTLite,2467,n10=307/n01=389,0.0021162762005779,True
+Exact_McNemar_Clean,Opportunity,PhysGuard-CfC vs ResNet1DSE,2467,n10=372/n01=406,0.2367466116199556,False
+Exact_McNemar_Clean,PAMAP2,PhysGuard-CfC vs ExtraTrees,5181,n10=170/n01=357,2.632213087141894e-16,True
+Exact_McNemar_Clean,PAMAP2,PhysGuard-CfC vs RandomForest,5181,n10=146/n01=394,2.5256554266723257e-27,True
+Exact_McNemar_Clean,PAMAP2,PhysGuard-CfC vs LinearSVC,5181,n10=344/n01=336,0.7883859363197001,False
+Exact_McNemar_Clean,PAMAP2,PhysGuard-CfC vs DeepConvLSTM,5181,n10=514/n01=310,1.180065368216389e-12,True
+Exact_McNemar_Clean,PAMAP2,PhysGuard-CfC vs BiLSTM,5181,n10=731/n01=301,7.060466676934381e-42,True
+Exact_McNemar_Clean,PAMAP2,PhysGuard-CfC vs TinyHAR,5181,n10=222/n01=334,2.328513687228462e-06,True
+Exact_McNemar_Clean,PAMAP2,PhysGuard-CfC vs HybridCNNCfC,5181,n10=464/n01=337,8.16592360017426e-06,True
+Exact_McNemar_Clean,PAMAP2,PhysGuard-CfC vs AttendAndDiscriminate,5181,n10=936/n01=302,8.468402074450578e-76,True
+Exact_McNemar_Clean,PAMAP2,PhysGuard-CfC vs ModernTCNLite,5181,n10=462/n01=294,1.0727365355006479e-09,True
+Exact_McNemar_Clean,PAMAP2,PhysGuard-CfC vs HARTLite,5181,n10=512/n01=329,2.9736457488076756e-10,True
+Exact_McNemar_Clean,PAMAP2,PhysGuard-CfC vs ResNet1DSE,5181,n10=416/n01=323,0.0007033080682673,True
+Exact_McNemar_Clean,UCI HAR,PhysGuard-CfC vs ExtraTrees,2947,n10=144/n01=63,1.788870149581397e-08,True
+Exact_McNemar_Clean,UCI HAR,PhysGuard-CfC vs RandomForest,2947,n10=201/n01=63,5.650136104530942e-18,True
+Exact_McNemar_Clean,UCI HAR,PhysGuard-CfC vs LinearSVC,2947,n10=151/n01=62,9.433738754743052e-10,True
+Exact_McNemar_Clean,UCI HAR,PhysGuard-CfC vs DeepConvLSTM,2947,n10=150/n01=67,1.7587996400876637e-08,True
+Exact_McNemar_Clean,UCI HAR,PhysGuard-CfC vs BiLSTM,2947,n10=220/n01=78,7.9675231060578e-17,True
+Exact_McNemar_Clean,UCI HAR,PhysGuard-CfC vs TinyHAR,2947,n10=150/n01=39,1.4967441440824774e-16,True
+Exact_McNemar_Clean,UCI HAR,PhysGuard-CfC vs HybridCNNCfC,2947,n10=177/n01=63,1.0199781692113615e-13,True
+Exact_McNemar_Clean,UCI HAR,PhysGuard-CfC vs AttendAndDiscriminate,2947,n10=119/n01=78,0.0042552240820041,True
+Exact_McNemar_Clean,UCI HAR,PhysGuard-CfC vs ModernTCNLite,2947,n10=121/n01=71,0.0003789054762399,True
+Exact_McNemar_Clean,UCI HAR,PhysGuard-CfC vs HARTLite,2947,n10=136/n01=80,0.0001688939607687,True
+Exact_McNemar_Clean,UCI HAR,PhysGuard-CfC vs ResNet1DSE,2947,n10=153/n01=72,7.03820669541911e-08,True
+Exact_McNemar_Clean,UCI HAPT,PhysGuard-CfC vs ExtraTrees,6884,n10=293/n01=456,2.812970754394361e-09,True
+Exact_McNemar_Clean,UCI HAPT,PhysGuard-CfC vs RandomForest,6884,n10=418/n01=445,0.3761395685216971,False
+Exact_McNemar_Clean,UCI HAPT,PhysGuard-CfC vs LinearSVC,6884,n10=381/n01=434,0.068468243328103,False
+Exact_McNemar_Clean,UCI HAPT,PhysGuard-CfC vs DeepConvLSTM,6884,n10=425/n01=436,0.7332768277152053,False
+Exact_McNemar_Clean,UCI HAPT,PhysGuard-CfC vs BiLSTM,6884,n10=699/n01=392,1.0992189980122251e-20,True
+Exact_McNemar_Clean,UCI HAPT,PhysGuard-CfC vs TinyHAR,6884,n10=351/n01=403,0.0631954542794422,False
+Exact_McNemar_Clean,UCI HAPT,PhysGuard-CfC vs HybridCNNCfC,6884,n10=411/n01=374,0.1987979646613072,False
+Exact_McNemar_Clean,UCI HAPT,PhysGuard-CfC vs AttendAndDiscriminate,6884,n10=366/n01=453,0.0026336425636095,True
+Exact_McNemar_Clean,UCI HAPT,PhysGuard-CfC vs ModernTCNLite,6884,n10=256/n01=348,0.000207845883371,True
+Exact_McNemar_Clean,UCI HAPT,PhysGuard-CfC vs HARTLite,6884,n10=452/n01=377,0.0101236083885535,True
+Exact_McNemar_Clean,UCI HAPT,PhysGuard-CfC vs ResNet1DSE,6884,n10=433/n01=466,0.2858484077490125,False
+Friedman_CV,mHealth,All 7 models,5,chi2=23.0753,0.000771657039708385,True
+Wilcoxon_CV,mHealth,PhysGuard-CfC vs RandomForest,5,"W=1.00, d=-0.1047",0.125,False
+Wilcoxon_CV,mHealth,PhysGuard-CfC vs ExtraTrees,5,"W=0.00, d=-0.1345",0.0625,False
+Wilcoxon_CV,mHealth,PhysGuard-CfC vs TinyHAR,5,"W=0.00, d=-0.0689",0.0625,False
+Wilcoxon_CV,mHealth,PhysGuard-CfC vs AttendAndDiscriminate,5,"W=5.00, d=+0.0231",0.625,False
+Wilcoxon_CV,mHealth,PhysGuard-CfC vs ModernTCNLite,5,"W=3.00, d=-0.0547",0.3125,False
+Wilcoxon_CV,mHealth,PhysGuard-CfC vs HARTLite,5,"W=5.00, d=+0.0191",0.625,False
+Friedman_CV,PAMAP2,All 7 models,4,chi2=18.0000,0.0062321951063773195,True
+Wilcoxon_CV,PAMAP2,PhysGuard-CfC vs RandomForest,4,"W=0.00, d=-0.0841",0.125,False
+Wilcoxon_CV,PAMAP2,PhysGuard-CfC vs ExtraTrees,4,"W=0.00, d=-0.0963",0.125,False
+Wilcoxon_CV,PAMAP2,PhysGuard-CfC vs TinyHAR,4,"W=2.00, d=-0.0334",0.375,False
+Wilcoxon_CV,PAMAP2,PhysGuard-CfC vs AttendAndDiscriminate,4,"W=1.00, d=+0.1179",0.25,False
+Wilcoxon_CV,PAMAP2,PhysGuard-CfC vs ModernTCNLite,4,"W=1.00, d=+0.0519",0.25,False
+Wilcoxon_CV,PAMAP2,PhysGuard-CfC vs HARTLite,4,"W=1.00, d=+0.0740",0.25,False
+Friedman_CV,Skoda,All 7 models,5,chi2=22.2000,0.0011138538271424198,True
+Wilcoxon_CV,Skoda,PhysGuard-CfC vs RandomForest,5,"W=0.00, d=-0.0648",0.0625,False
+Wilcoxon_CV,Skoda,PhysGuard-CfC vs ExtraTrees,5,"W=0.00, d=-0.0732",0.0625,False
+Wilcoxon_CV,Skoda,PhysGuard-CfC vs TinyHAR,5,"W=0.00, d=-0.0569",0.0625,False
+Wilcoxon_CV,Skoda,PhysGuard-CfC vs AttendAndDiscriminate,5,"W=7.00, d=-0.0007",1.0,False
+Wilcoxon_CV,Skoda,PhysGuard-CfC vs ModernTCNLite,5,"W=5.00, d=-0.0252",0.625,False
+Wilcoxon_CV,Skoda,PhysGuard-CfC vs HARTLite,5,"W=2.00, d=-0.0181",0.1875,False
+Friedman_CV,Opportunity,All 7 models,4,chi2=21.7500,0.0013438588109165432,True
+Wilcoxon_CV,Opportunity,PhysGuard-CfC vs RandomForest,4,"W=0.00, d=-0.2003",0.125,False
+Wilcoxon_CV,Opportunity,PhysGuard-CfC vs ExtraTrees,4,"W=0.00, d=-0.2336",0.125,False
+Wilcoxon_CV,Opportunity,PhysGuard-CfC vs TinyHAR,4,"W=0.00, d=-0.1468",0.125,False
+Wilcoxon_CV,Opportunity,PhysGuard-CfC vs AttendAndDiscriminate,4,"W=1.00, d=-0.0393",0.25,False
+Wilcoxon_CV,Opportunity,PhysGuard-CfC vs ModernTCNLite,4,"W=0.00, d=-0.0795",0.125,False
+Wilcoxon_CV,Opportunity,PhysGuard-CfC vs HARTLite,4,"W=0.00, d=-0.0865",0.125,False
+Friedman_CV,LARa,All 7 models,4,chi2=14.7857,0.021990479425440735,True
+Wilcoxon_CV,LARa,PhysGuard-CfC vs RandomForest,4,"W=0.00, d=+0.0636",0.125,False
+Wilcoxon_CV,LARa,PhysGuard-CfC vs ExtraTrees,4,"W=0.00, d=+0.0763",0.125,False
+Wilcoxon_CV,LARa,PhysGuard-CfC vs TinyHAR,4,"W=4.00, d=+0.0042",0.875,False
+Wilcoxon_CV,LARa,PhysGuard-CfC vs AttendAndDiscriminate,4,"W=0.00, d=+0.0591",0.125,False
+Wilcoxon_CV,LARa,PhysGuard-CfC vs ModernTCNLite,4,"W=0.00, d=+0.0740",0.125,False
+Wilcoxon_CV,LARa,PhysGuard-CfC vs HARTLite,4,"W=1.00, d=+0.0480",0.25,False

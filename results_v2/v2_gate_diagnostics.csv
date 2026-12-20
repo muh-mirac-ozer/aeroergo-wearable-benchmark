@@ -1,0 +1,66 @@
+dataset,scenario,level,mean_alpha_all,mean_alpha_clean_ch,mean_alpha_corrupted_ch
+Skoda,gaussian_noise,0.0,0.8415,0.8415,
+Skoda,gaussian_noise,0.25,0.7326,,0.7326
+Skoda,gaussian_noise,0.5,0.6182,,0.6182
+Skoda,gaussian_noise,1.0,0.4656,,0.4656
+Skoda,dropout_zero,0.5,0.6208,,0.6208
+Skoda,dropout_zoh,0.5,0.8394,,0.8394
+Skoda,imu_drop_1,1.0,0.643,0.8404,0.0509
+mHealth,gaussian_noise,0.0,0.7895,0.7895,
+mHealth,gaussian_noise,0.25,0.708,,0.708
+mHealth,gaussian_noise,0.5,0.6421,,0.6421
+mHealth,gaussian_noise,1.0,0.538,,0.538
+mHealth,dropout_zero,0.5,0.6998,,0.6998
+mHealth,dropout_zoh,0.5,0.7994,,0.7994
+mHealth,mag_bias,0.0,0.7895,0.7895,
+mHealth,mag_bias,30.0,0.7838,0.7947,0.7529
+mHealth,mag_bias,60.0,0.7773,0.7947,0.7279
+mHealth,mag_bias,120.0,0.7651,0.7947,0.6812
+mHealth,imu_drop_1,1.0,0.5852,0.7958,0.2575
+LARa,gaussian_noise,0.0,0.7067,0.7067,
+LARa,gaussian_noise,0.25,0.67,,0.67
+LARa,gaussian_noise,0.5,0.6425,,0.6425
+LARa,gaussian_noise,1.0,0.6099,,0.6099
+LARa,dropout_zero,0.5,0.6452,,0.6452
+LARa,dropout_zoh,0.5,0.7041,,0.7041
+LARa,mag_bias,0.0,0.7067,0.7067,
+LARa,mag_bias,30.0,0.7067,0.7065,0.7071
+LARa,mag_bias,60.0,0.7067,0.7065,0.7071
+LARa,mag_bias,120.0,0.7067,0.7065,0.7071
+LARa,imu_drop_1,1.0,0.5368,0.7057,0.1992
+Opportunity,gaussian_noise,0.0,0.7036,0.7036,
+Opportunity,gaussian_noise,0.25,0.6591,,0.6591
+Opportunity,gaussian_noise,0.5,0.6359,,0.6359
+Opportunity,gaussian_noise,1.0,0.6059,,0.6059
+Opportunity,dropout_zero,0.5,0.6289,,0.6289
+Opportunity,dropout_zoh,0.5,0.7005,,0.7005
+Opportunity,mag_bias,0.0,0.7036,0.7036,
+Opportunity,mag_bias,30.0,0.7036,0.7005,0.7098
+Opportunity,mag_bias,60.0,0.7036,0.7005,0.7099
+Opportunity,mag_bias,120.0,0.7037,0.7005,0.7101
+Opportunity,imu_drop_1,1.0,0.5992,0.7033,0.1829
+PAMAP2,gaussian_noise,0.0,0.8068,0.8068,
+PAMAP2,gaussian_noise,0.25,0.6965,,0.6965
+PAMAP2,gaussian_noise,0.5,0.6441,,0.6441
+PAMAP2,gaussian_noise,1.0,0.5723,,0.5723
+PAMAP2,dropout_zero,0.5,0.6811,,0.6811
+PAMAP2,dropout_zoh,0.5,0.8095,,0.8095
+PAMAP2,mag_bias,0.0,0.8068,0.8068,
+PAMAP2,mag_bias,30.0,0.7971,0.8074,0.7755
+PAMAP2,mag_bias,60.0,0.7798,0.8074,0.7217
+PAMAP2,mag_bias,120.0,0.7476,0.8074,0.6215
+PAMAP2,imu_drop_1,1.0,0.6307,0.8103,0.2515
+UCI HAR,gaussian_noise,0.0,0.8114,0.8114,
+UCI HAR,gaussian_noise,0.25,0.6465,,0.6465
+UCI HAR,gaussian_noise,0.5,0.5612,,0.5612
+UCI HAR,gaussian_noise,1.0,0.4261,,0.4261
+UCI HAR,dropout_zero,0.5,0.5546,,0.5546
+UCI HAR,dropout_zoh,0.5,0.7959,,0.7959
+UCI HAR,imu_drop_1,1.0,0.5539,0.814,0.0336
+UCI HAPT,gaussian_noise,0.0,0.8137,0.8137,
+UCI HAPT,gaussian_noise,0.25,0.6252,,0.6252
+UCI HAPT,gaussian_noise,0.5,0.478,,0.478
+UCI HAPT,gaussian_noise,1.0,0.2575,,0.2575
+UCI HAPT,dropout_zero,0.5,0.5152,,0.5152
+UCI HAPT,dropout_zoh,0.5,0.819,,0.819
+UCI HAPT,imu_drop_1,1.0,0.4624,0.7867,0.1381

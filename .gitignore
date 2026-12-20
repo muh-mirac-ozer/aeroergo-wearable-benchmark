@@ -1,5 +1,7 @@
 # Local submission packages, templates, and compiled documents
+IEEE_Submission/
 IOP_Submission/
+ScholarOne_Upload/
 submission/
 *.pdf
 *.docx
@@ -7,10 +9,13 @@ IOPP-WordTemplate-SingleCol-DoubleAnon.*
 
 # Raw public corpora, legacy scripts, model binaries, and cached predictions
 data/raw/
+data/raw_v2/
 legacy/
-models/
+/models/
+/models_v2/
 results/predictions/
 results/*.md
+results_v2/*.md
 results/references_iop_ordered_1_92.txt
 
 # Python caches, virtual environments, logs, and OS metadata
